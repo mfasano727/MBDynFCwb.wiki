@@ -12,7 +12,7 @@ open the MBDyn work bench
 
 open a FreeCAD model
 
-<img src="https://github.com/mfasano727/MBDynFCwb/blob/master/icons/IVP_icon.svg" width="32" height="32">  This command will open a tabbed dialogbox.
+<img src="https://github.com/mfasano727/MBDynFCwb/blob/media/icons/IVP_icon.svg" width="32" height="32">  This command will open a tabbed dialogbox.
 * The first tab is for input of initial values and optionally the solver type.
 * The gravity tab lets you set the gravity parameters both uniform and central
 * The control data and force tabs are unused
@@ -26,6 +26,6 @@ A dialog will open with a selection box with a list of solid objects in the Free
 
 <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/screenshots/reference.JPG" width="300" height="450">
 
-hello
-<img src="https://github.com/mfasano727/MBDynFCwb/blob/media/icons/struct_node_icon.svg" width="32" height="32">
+
+<img src="https://github.com/mfasano727/MBDynFCwb/blob/media/icons/struct_node_icon.svg" width="32" height="32">  The structural node command opens a dialog to input the parameters for a new structural node object. The combobox At the top allows you to choose the stuctural nod type.  The node types are static, dynamic and modal, The three text field at the top are for the x, y,z position of the node. With the comobox labeled orientation matrix type you set the orientation matrix type.  The choices for orientation matrix type are xy, xz,yz, matr, euler123, euler313, euler321, vector. The xy, xz ,yz are for when 2 rows of the orientation matrix input fields are set. The rows 1, 2, 3 for the x, y, z respectively are used. The matr type needs to have all 9 orientation matrix input fields need to be set.  The euler and vector orientation matrix types use only the first row of the orientation matrix input fields.  Only the input fields needed for the orientation type will be visible. The second to last row of input fields is for the velocity vector.  The last row is for setting the angular velocity.
 
