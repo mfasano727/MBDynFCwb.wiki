@@ -9,4 +9,5 @@ Start with a FreeCAD model
 
 
 <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/icons/rigidbody_icon.svg" width="32" height="32">  This command creates a rigid body scripted object and a node object.
-A dialog will open with a selection box with a list of solid objects in the FreeCAD model.  The node will have the position of the center of mass and orientation of the FreeCAD rotation of the solid. The Body will have a Mass given by the density times FreeCad Volume property of the solid (now density is hard coded to be .01 g/mm**3). The moment of inertia matrix is the density times the FreeCAD MatrixOfInertia property. 
+A dialog will open with a selection box with a list of linked objects in the FreeCAD model.  The node will have the position of the center of mass and orientation of the FreeCAD rotation of the solid. The Body will have a Mass given by the density times FreeCad Volume property of the solid (now density is hard coded to be .01 g/mm**3). The moment of inertia matrix is the density times the FreeCAD MatrixOfInertia property. 
+
