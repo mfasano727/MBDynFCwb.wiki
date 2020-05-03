@@ -18,4 +18,5 @@ A dialog will open with a selection box with a list of linked objects in the Fre
 <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/screenshots/nodes.JPG" width="300" height="450">
 
 
+
 <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/icons/RevolutePinIcon.svg" width="32" height="32">  The revolute pin command creates a revolute pin joint object. A dialog box opens to input the joint parameters.
