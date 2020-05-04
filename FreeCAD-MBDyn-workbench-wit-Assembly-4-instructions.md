@@ -19,4 +19,4 @@ A dialog will open with a selection box with a list of linked objects in the Fre
 
 
 
-<img src="https://github.com/mfasano727/MBDynFCwb/blob/media/icons/RevolutePinIcon.svg" width="32" height="32">  The revolute pin command creates a revolute pin joint object. A dialog box opens to input the joint parameters.
+<img src="https://github.com/mfasano727/MBDynFCwb/blob/media/icons/RevolutePinIcon.svg" width="32" height="32">  The revolute pin command creates a revolute pin joint object. A dialog box opens to input the joint parameters.  A dialog box opens to input the joint parameters.  At the top left is a combobox where you choose the node for the revolving part.  The top right has a combobox for the link constraint. A constraint in Assembly4 is an alignment of local coordinate systems(LCS) of each link part.  It is stored as a property of the link part and has the information as the LCS attached by the link part and the LCS of another link part to which it is attached.  In the case of the revolute pin joint the grounded LCS is will likely in the Parent Assembly. 
