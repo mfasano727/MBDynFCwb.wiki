@@ -39,3 +39,5 @@ A dialog will open with a selection box with a list of linked objects in the Fre
 
 
 <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/icons/postproc_icon.svg" width="32" height="32">  This command will start an animation of the FreeCAD model from the output of the MBDyn simulation.  A dialog box opens where you will select an MBDyn output file; the "Browse button will open a file dialog box allowing you to choose a file.  The "OK" button will start the animation.  Only the .mov file is used for the animation at this time.
+
+<img src="https://github.com/mfasano727/MBDynFCwb/blob/media/screenshots/PostProcess.JPG" width="450" height="350">
