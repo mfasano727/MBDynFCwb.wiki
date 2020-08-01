@@ -129,11 +129,11 @@ Create an MBDyn model with the initial value problem command.<img src="https://g
 
 At this point in the MBDyn group has an objects "integration method", "initial values", and "gravity".  There are groups called "References", "Nodes", "Bodies", and "Elements".  In the Reference group is an object "global_reference". In the Elements group are three groups called "Bodies", "Joints", and "Forces".
 
-Create a body element with the command.   
+Create a body element with the command.<img src="https://github.com/mfasano727/MBDynFCwb/blob/media/icons/rigidbody_icon.svg" width="18" height="18">   
 *     Choose "rod1" in the combobox.  
 *     Set the density to 0.01.  
 *     Click OK to create a body element and a node at the center of mass of rod1.  
-Create another body element with the command.   
+Create another body element with the command.<img src="https://github.com/mfasano727/MBDynFCwb/blob/media/icons/rigidbody_icon.svg" width="18" height="18">   
 *     Choose "rod2" in the combobox.  
 *     Set the density to 0.01.  
 *     Click OK to create a body element and a node at the center of mass of rod2.  
