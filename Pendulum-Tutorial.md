@@ -143,6 +143,8 @@ Create a revolute pin joint with the command.<img src="https://github.com/mfasan
 *     Choose the radio button labeled "choose LCS axis for rotation".  
 *     Select "rod1#LCS_1 y" in the combobox labeled "choose Z axis from LCS".  
 *     Click OK to finish.  
+<img src="https://github.com/mfasano727/MBDynFCwb/blob/media/pend%20tutorial/rev_pin.JPG" width="500" height="400">  
+
 Create a revolute hinge joint with the command.<img src="https://github.com/mfasano727/MBDynFCwb/blob/media/icons/RevoluteHingeIcon.svg" width="18" height="18">     
 *     In the combobox labeled "node 1" select "rod1|cm".  
 *     In the combobox labeled "node 2" select "rod2|cm".  
@@ -150,7 +152,7 @@ Create a revolute hinge joint with the command.<img src="https://github.com/mfas
 *     Choose the radio button labeled "choose LCS axis for rotation".  
 *     select "rod2#LCS_1 y" in the combobox labeled "choose Z axis from LCS".  
 *     Click OK to finish.      
-
+<img src="https://github.com/mfasano727/MBDynFCwb/blob/media/pend%20tutorial/rev_hinge.JPG" width="500" height="400">
 
 **Running the simulation.**  
 Create the MBDyn input file write MBDyn input command.  
