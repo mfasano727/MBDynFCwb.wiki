@@ -23,7 +23,7 @@ Create a Part in the assembly.
 If you don't have Assembly4 use the add-on manager to install the Assembly4 workbench.  
 Create a new FreeCAD file.  
 Activate the Assembly4 workbench.  
-create an Assembly using Assembly4 create Assembly command. The new object is automatically called "Model".  
+create an Assembly using Assembly4 create Assembly command.![](https://github.com/mfasano727/MBDynFCwb/blob/media/pend%20tutorial/asm4_icons/Asm4_Model.svg) The new object is automatically called "Model".  
 create a Part using Assembly4 create part command. Call it "rod". A new part will be in the Parts group at the top of the model tree.  
 select the part.   
 activate the part design workbench.  
