@@ -84,11 +84,15 @@ Attach the link with the command.<img src="https://github.com/mfasano727/MBDynFC
 *     On the left there is a list of of LCSs associated with rod1. select "LCS_1".  
 *     On the right there is a list of of LCSs associated with the parent assembly. select "LCS_gnd".  
 *     Click OK button at the top of the task panel to finish.  
+<img src="https://github.com/mfasano727/MBDynFCwb/blob/media/pend%20tutorial/place_link1.JPG" width="400" height="500">
 Place the part rod1 by editing the Attachment Offset property.   
 *     In the property view panel double click the ... to the right of the Attachment Offset property.  
 *     The task panel will show a placement editor.  
 *     In the field labeled "around y-axis:", type "30.0" to have it rotate 30 degrees around the y-axis.   
 *     Click OK button at the top of the task panel to finish.  
+
+<img src="https://github.com/mfasano727/MBDynFCwb/blob/media/pend%20tutorial/prop_view.png" width="400" height="500"> <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/pend%20tutorial/attach_offset.JPG" width="400" height="500">  
+
 Insert another part in the assembly using the command.  
 *     In the task panel there is a list of parts available. Select to highlight rod listed as "pend#rod".  
 *     Name the link in the field at the bottom of the task panel. call it "rod2".  
