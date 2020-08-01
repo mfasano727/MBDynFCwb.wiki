@@ -1,5 +1,5 @@
 
-Set up the workbench
+**Set up the workbench**
 
 You will need FreeCAD v0.17.?  
 From Github go to the MBDynFCwb repository.    
@@ -19,7 +19,7 @@ Accept the modification (ok or apply).
 
 
 
-Create a Part in the assembly.  
+**Create a Part in the assembly.**  
 If you don't have Assembly4 use the add-on manager to install the Assembly4 workbench.  
 Create a new FreeCAD file.  
 Activate the Assembly4 workbench.  
@@ -61,7 +61,7 @@ Right click on LCS_2 and select edit datum..
 Save the file, I called it "pend", close it and reopen the file. Don't skip this step. App::Link feature needs this.  
 
 
-Build the assembly  
+**Build the assembly**  
 select the Model in the model tree.  
 Create another LCS call it LCS_gnd.  
 Right click on LCS_gnd and select edit datum.   
@@ -84,7 +84,8 @@ Attach the link with the command.<img src="https://github.com/mfasano727/MBDynFC
 *     On the left there is a list of of LCSs associated with rod1. select "LCS_1".  
 *     On the right there is a list of of LCSs associated with the parent assembly. select "LCS_gnd".  
 *     Click OK button at the top of the task panel to finish.  
-<img src="https://github.com/mfasano727/MBDynFCwb/blob/media/pend%20tutorial/place_link1.JPG" width="400" height="500">
+<img src="https://github.com/mfasano727/MBDynFCwb/blob/media/pend%20tutorial/place_link1.JPG" width="400" height="500">  
+
 Place the part rod1 by editing the Attachment Offset property.   
 *     In the property view panel double click the ... to the right of the Attachment Offset property.  
 *     The task panel will show a placement editor.  
@@ -93,10 +94,10 @@ Place the part rod1 by editing the Attachment Offset property.
 
 <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/pend%20tutorial/prop_view.png" width="400" height="500"> <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/pend%20tutorial/attach_offset.JPG" width="400" height="500">  
 
-Insert another part in the assembly using the command.  
+Insert another part in the assembly using the command.<img src="https://github.com/mfasano727/MBDynFCwb/blob/media/pend%20tutorial/asm4_icons/Link_Part.svg" width="18" height="18">  
 *     In the task panel there is a list of parts available. Select to highlight rod listed as "pend#rod".  
 *     Name the link in the field at the bottom of the task panel. call it "rod2".  
-Attach the link with the command.  
+Attach the link with the command.<img src="https://github.com/mfasano727/MBDynFCwb/blob/media/pend%20tutorial/asm4_icons/Place_Link.svg" width="18" height="18">  
 *     In the task panel. at the top there is a text field with "rod2" in it.  
 *     below that is a combobox. pull down the list and select "rod1".  
 *     On the left there is a list of of LCSs associated with rod2. select "LCS_1".  
@@ -109,7 +110,7 @@ Place the part rod2 by editing the Attachment Offset property.
 *     Click OK button at the top of the task panel to finish.    
 
 
-Create the MBDyn model       
+**Create the MBDyn model**       
 Activate the MBDyn workbench.  
 Create an MBDyn model with the initial value problem command.  
 *     Set the Initial Time to 0.0.   
@@ -150,7 +151,7 @@ Create a revolute hinge joint with the command.
 *     Click OK to finish.      
 
 
-Running the simulation.  
+**Running the simulation.**  
 Create the MBDyn input file write MBDyn input command.  
 *     Choose MBDyn fo the solver.  
 *     Give the input file a name.  Call it "pend_hinge_input". An extension .mbd will be added automatically.  
@@ -161,7 +162,7 @@ Create the MBDyn input file write MBDyn input command.
 *     The output files MBDyn writes will be in the selected folder.  
 
 
-Start post processing with the command.  
+**Start post processing with the command.**  
 *     Press the "select output" button and a select file dialog will open.  
 *     Select one of the MBDyn output files. choose "pend_hinge_input.mov".  
 *     Click OK to start the animation.  
