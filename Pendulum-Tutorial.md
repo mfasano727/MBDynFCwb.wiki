@@ -6,9 +6,10 @@ From Github go to the MBDynFCwb repository.
 https://github.com/mfasano727/MBDynFCwb
 go to the asm4 branch of the repository. It is the default branch.
 Download the zip file. Extract the files.  
-Open the folder "MBDynFCwb-asm4" in it is another folder named "MBDynFCwb-asm4" move this folder to the Mod folder of FreeCAD 
-Activate the MBDyn workbenches.
-Go on the preference page by selecting  the edit menu and choose "preferences" 
+Open the folder "MBDynFCwb-asm4" in it is another folder named "MBDynFCwb-asm4" move this folder to the Mod folder of FreeCAD.
+Start FreeCAD. 
+Activate the MBDyn workbench.
+Go on the preference page by selecting the edit menu and choose "preferences" 
 Scroll down on the left panel and select MBDyn   
 Go to the solver tab on the right panel
 Give a name to your solver and add the path of the MBDyn executable(including binary) then click the + button
@@ -18,10 +19,10 @@ Accept the modification (ok or apply)
 
 
 Create a Part in the assembly
-If you don't have Assemly4 use the add-on manager to install the Assembly4 workbench
+If you don't have Assembly4 use the add-on manager to install the Assembly4 workbench
 Create a new FreeCAD file
 Activate the Assembly4 workbench
-create an Assemly using Assembly4 create Assembly command. The new object is automatically called "Model"
+create an Assembly using Assembly4 create Assembly command. The new object is automatically called "Model"
 create a Part using Assembly4 create part command. Call it "rod". A new part will be in the Parts group at the top of the model tree.
 select the part 
 activate the part design workbench
@@ -58,8 +59,8 @@ Build the assembly
 select the Model in the model tree
 Create another LCS call it LCS_gnd
 Right click on LCS_gnd and select edit datum. 
-    In the task pannel a button at the top left will say selecting.
-    You will select a reference.  LCS at the global origin (LCS_Origin). You can slect it in the model tree.
+    In the task panel a button at the top left will say selecting.
+    You will select a reference.  LCS at the global origin (LCS_Origin). You can select it in the model tree.
     In the text field to the right of the button it will say something like "LCS_Origin".
     The LCS_gnd should be positioned at the origin 
     to center it on the face of the rod. change the Attachment Offsets at the bottom of the task panel.
