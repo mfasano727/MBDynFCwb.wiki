@@ -42,7 +42,9 @@ Right click on LCS_1 and select edit datum.
 *     change the text field labeled "In x-direction" to 5.0 mm and the text field labeled "In y-direction" to -5.0 mm.  
 *     Change the rotation about the appropriate axis so its orientation matches the global orientation. In example it's rotated about x 180deg.  
 *     Click OK button at the top of the task panel to finish.  
-select the rod part in the model tree.  
+<img src="https://github.com/mfasano727/MBDynFCwb/blob/media/pend%20tutorial/edit_LCS_1.JPG" width="400" height="500">  
+
+select the part "rod" in the model tree.  
 Create another LCS call it LCS_2.  
 Right click on LCS_2 and select edit datum..   
 *     In the task panel a button at the top left will say selecting..  
@@ -53,6 +55,7 @@ Right click on LCS_2 and select edit datum..
 *     change the text field labeled "In x-direction" to 5.0 mm and the text field labeled "In y-direction" to 5.0 mm.  
 *     No need to change the rotation about any axis so its orientation matches the global orientation.  
 *     Click OK button at the top of the task panel to finish.  
+<img src="https://github.com/mfasano727/MBDynFCwb/blob/media/pend%20tutorial/edit_LCS_2.JPG" width="400" height="500">  
 Save the file, I called it "pend", close it and reopen the file. Don't skip this step. App::Link feature needs this.  
 
 
