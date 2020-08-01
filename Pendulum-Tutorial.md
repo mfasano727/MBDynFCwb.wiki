@@ -137,13 +137,13 @@ Create another body element with the command.<img src="https://github.com/mfasan
 *     Choose "rod2" in the combobox.  
 *     Set the density to 0.01.  
 *     Click OK to create a body element and a node at the center of mass of rod2.  
-Create a revolute pin joint with the command.  
+Create a revolute pin joint with the command.<img src="https://github.com/mfasano727/MBDynFCwb/blob/media/icons/RevolutePinIcon.svg" width="18" height="18">     
 *     In the combobox labeled "node" select "rod1|cm".  
 *     Select the link constraint "rod1#LCS_1 to Parent Assembly#LCS_gnd".  
 *     Choose the radio button labeled "choose LCS axis for rotation".  
 *     Select "rod1#LCS_1 y" in the combobox labeled "choose Z axis from LCS".  
 *     Click OK to finish.  
-Create a revolute hinge joint with the command.  
+Create a revolute hinge joint with the command.<img src="https://github.com/mfasano727/MBDynFCwb/blob/media/icons/RevoluteHingeIcon.svg" width="18" height="18">     
 *     In the combobox labeled "node 1" select "rod1|cm".  
 *     In the combobox labeled "node 2" select "rod2|cm".  
 *     Select the link constraint "rod2#LCS_1 to rod1#LCS_2".  
