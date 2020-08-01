@@ -1,12 +1,13 @@
 
 Set up the workbench
 
-You will need FreeCAD v0.17.?
-From Github go to the MBDynFCwb repository.  
-https://github.com/mfasano727/MBDynFCwb
-go to the asm4 branch of the repository. It is the default branch.
-Download the zip file. Extract the files.  
-Open the folder "MBDynFCwb-asm4" in it is another folder named "MBDynFCwb-asm4" move this folder to the Mod folder of FreeCAD.
+You will need FreeCAD v0.17.?  
+From Github go to the MBDynFCwb repository.    
+https://github.com/mfasano727/MBDynFCwb  
+go to the asm4 branch of the repository. It is the default branch.   
+Download the zip file. Extract the files.    
+Open the folder "MBDynFCwb-asm4" in it is another folder named "MBDynFCwb-asm4"   
+           move this folder to the Mod folder of FreeCAD.   
 Start FreeCAD. 
 Activate the MBDyn workbench.
 Go on the preference page by selecting the edit menu and choose "preferences" 
