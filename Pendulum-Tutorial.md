@@ -42,6 +42,7 @@ Right click on LCS_1 and select edit datum.
 *     change the text field labeled "In x-direction" to 5.0 mm and the text field labeled "In y-direction" to -5.0 mm.  
 *     Change the rotation about the appropriate axis so its orientation matches the global orientation. In example it's rotated about x 180deg.  
 *     Click OK button at the top of the task panel to finish.  
+
 <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/pend%20tutorial/edit_LCS_1.JPG" width="400" height="500">  
 
 select the part "rod" in the model tree.  
@@ -56,6 +57,7 @@ Right click on LCS_2 and select edit datum..
 *     No need to change the rotation about any axis so its orientation matches the global orientation.  
 *     Click OK button at the top of the task panel to finish.  
 <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/pend%20tutorial/edit_LCS_2.JPG" width="400" height="500">  
+
 Save the file, I called it "pend", close it and reopen the file. Don't skip this step. App::Link feature needs this.  
 
 
@@ -71,10 +73,12 @@ Right click on LCS_gnd and select edit datum.
 *     change the text field labeled "In x-direction" to 5.0 mm and the text field labeled "In y-direction" to 5.0 mm.  
 *     No need to change the rotation about any axis so its orientation matches the global orientation.  
 *     Click OK button at the top of the task panel to finish.  
-Insert a part in the assembly using the command.  
+<img src="https://github.com/mfasano727/MBDynFCwb/blob/media/pend%20tutorial/edit_LCS_gnd.JPG" width="400" height="500">  
+
+Insert a part in the assembly using the command.<img src="https://github.com/mfasano727/MBDynFCwb/blob/media/pend%20tutorial/asm4_icons/Link_Part.svg" width="18" height="18">  
 *     In the task panel there is a list of parts available. Select to highlight rod listed as "pend#rod".  
 *     Name the link in the field at the bottom of the task panel. call it "rod1".  
-Attach the link with the command.  
+Attach the link with the command.<img src="https://github.com/mfasano727/MBDynFCwb/blob/media/pend%20tutorial/asm4_icons/Place_Link.svg" width="18" height="18">  
 *     In the task panel. at the top there is a text field with "rod1" in it.  
 *     Below that is a combobox. pull down the list and select "Parent Assembly".  
 *     On the left there is a list of of LCSs associated with rod1. select "LCS_1".  
