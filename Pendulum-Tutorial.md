@@ -25,14 +25,14 @@ Create a new FreeCAD file.
 Activate the Assembly4 workbench.  
 create an Assembly using Assembly4 create Assembly command.<img src="https://github.com/mfasano727/MBDynFCwb/blob/media/pend%20tutorial/asm4_icons/Asm4_Model.svg" width="18" height="18"> The new object is automatically called "Model".  
 create a Part using Assembly4 create part command.<img src="https://github.com/mfasano727/MBDynFCwb/blob/media/pend%20tutorial/asm4_icons/Asm4_Part.svg" width="18" height="18"> Call it "rod". A new part will be in the Parts group at the top of the model tree.  
-select the part.   
+select the part "rod".   
 activate the part design workbench.  
 create a sketch in the xy plane.  
 draw a square 10mm by 10mm and constrain it so a lower left corner of the square is at the origin.  
 pad the square sketch in the positive z direction 100mm.  
 activate the assembly4 workbench.  
 select the rod part in the model tree.  
-Create local coordinate system(LCS) using the command. It will prompt for a name. call it "LCS_1".  
+Create local coordinate system(LCS) using the command.<img src="https://github.com/mfasano727/MBDynFCwb/blob/media/pend%20tutorial/asm4_icons/CoordinateSystem.svg" width="18" height="18"> It will prompt for a name. call it "LCS_1".  
 Right click on LCS_1 and select edit datum.   
 *     In the task panel a button at the top left will say selecting.  
 *     You will select a reference.  Select the face of the rod at the xy plane in the view screen.  
