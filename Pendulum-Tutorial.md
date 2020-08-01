@@ -155,7 +155,7 @@ Create a revolute hinge joint with the command.<img src="https://github.com/mfas
 <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/pend%20tutorial/rev_hinge.JPG" width="500" height="400">
 
 **Running the simulation.**  
-Create the MBDyn input file write MBDyn input command.  
+Create the MBDyn input file write MBDyn input command.<img src="https://github.com/mfasano727/MBDynFCwb/blob/media/icons/WrtMBDynIcon.svg" width="18" height="18">  
 *     Choose MBDyn fo the solver.  
 *     Give the input file a name.  Call it "pend_hinge_input". An extension .mbd will be added automatically.  
 *     Set the path for the input file.  The "Browse" button will open a select folder dialog.   
@@ -163,12 +163,15 @@ Create the MBDyn input file write MBDyn input command.
 *     Press the "run simulation" button to run MBDyn.  
 *     Open the file "_console.log" in the selected folder to see the output MBDyn writes to the console. Any errors MBDyn has will be there.  
 *     The output files MBDyn writes will be in the selected folder.  
+<img src="https://github.com/mfasano727/MBDynFCwb/blob/media/pend%20tutorial/write_input.JPG" width="500" height="400">
+
 
 **Post Processing**  
-Start post processing with the command.   
+Start post processing with the command.<img src="https://github.com/mfasano727/MBDynFCwb/blob/media/icons/postproc_icon.svg" width="18" height="18">     
 *     Press the "select output" button and a select file dialog will open.  
 *     Select one of the MBDyn output files. choose "pend_hinge_input.mov".  
 *     Click OK to start the animation.  
+<img src="https://github.com/mfasano727/MBDynFCwb/blob/media/pend%20tutorial/post_process.JPG" width="500" height="400">
     
 
 
