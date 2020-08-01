@@ -112,7 +112,7 @@ Place the part rod2 by editing the Attachment Offset property.
 
 **Create the MBDyn model**       
 Activate the MBDyn workbench.  
-Create an MBDyn model with the initial value problem command.  
+Create an MBDyn model with the initial value problem command.<img src="https://github.com/mfasano727/MBDynFCwb/blob/media/icons/IVP_icon.svg" width="18" height="18">  
 *     Set the Initial Time to 0.0.   
 *     Set the Final Time to 30.0.  
 *     Set the Time Step to 0.10.  
@@ -125,6 +125,7 @@ Create an MBDyn model with the initial value problem command.
 *     Select Uniform in the combobox to set to uniform gravity.  
 *     In the Direction group set X: to 0, Y: to 0, and Z: to 1.  
 *     Click the Set Gravity button.  
+<img src="https://github.com/mfasano727/MBDynFCwb/blob/media/pend%20tutorial/set_IVP.JPG" width="400" height="500"> <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/pend%20tutorial/set_gravity.JPG" width="400" height="500">  
 
 At this point in the MBDyn group has an objects "integration method", "initial values", and "gravity".  There are groups called "References", "Nodes", "Bodies", and "Elements".  In the Reference group is an object "global_reference". In the Elements group are three groups called "Bodies", "Joints", and "Forces".
 
@@ -161,8 +162,8 @@ Create the MBDyn input file write MBDyn input command.
 *     Open the file "_console.log" in the selected folder to see the output MBDyn writes to the console. Any errors MBDyn has will be there.  
 *     The output files MBDyn writes will be in the selected folder.  
 
-
-**Start post processing with the command.**  
+**Post Processing**  
+Start post processing with the command.   
 *     Press the "select output" button and a select file dialog will open.  
 *     Select one of the MBDyn output files. choose "pend_hinge_input.mov".  
 *     Click OK to start the animation.  
