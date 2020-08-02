@@ -1,3 +1,18 @@
+Set up the workbench
+
+You will need FreeCAD v0.19.?
+From Github go to the MBDynFCwb repository.  
+https://github.com/mfasano727/MBDynFCwb
+go to the asm4 branch of the repository. It is the default branch.
+Download the zip file. Extract the files.  
+Open the folder "MBDynFCwb-asm4" in it is another folder named "MBDynFCwb-asm4" move this folder to the Mod folder of FreeCAD 
+Activate the MBBDyn workbenches.
+Go on the preference page by selecting  the edit menu and choose "preferences" 
+Scroll down on the left panel and select MBDyn   
+Go to the solver tab on the right panel
+Give a name to your solver and add the path of the MBDyn executable(including binary) then click the + button
+Select the default solver Leave the "use wsl" unchecked
+Accept the modification (ok or apply)
 Start with a FreeCAD model 
 
 <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/icons/IVP_icon.svg" width="32" height="32">  This command will open a tabbed dialogbox.
@@ -39,7 +54,7 @@ A dialog will open with a selection box with a list of linked objects in the Fre
 
 
 
-<img src="https://github.com/mfasano727/MBDynFCwb/blob/media/icons/TotalJointIcon.svg" width="32" height="32">  The total joint command creates a total joint object.  A dialog box opens to input the joint parameters.  At the top left is a combobox where you choose the first node(node1) for the joint.  Just below the node  1 combobox is a combobox, labeled "node 1 LCS pos. offset and orient", to choose an LCS that defines the position offset and position orientation for node 1.  Below this is the comobox labeled, "node 1 LCS rotation orientation", to choose an LCS defining the rotation orientation for node 1.  At the top right is a combobox where you choose the seond node(node2) for the joint.  Just below the node 2 combobox is a combobox, labeled "node 2 LCS pos. offset and orient", to choose an LCS that defines the position offset and position orientation for node 2.  Below this is the comobox labeled, "node 2 LCS rotation orientation", to choose an LCS defining the rotation orientation for node 2.  There are 4 rows of three check boxes;  The first row indicates which axes the position relative to the node 1 position LCS chosen above is constrained.  If the box is checked, the node in that axis is constrained.  The next row is to impose a velocity of the axis checked. the axis for the position must not be checked.  The bottom two rows of check boxes are to constrain rotation and impose angular velocity in the directions of the node 1 LCS rotation orientation chosen. 
+<img src="https://github.com/mfasano727/MBDynFCwb/blob/media/icons/TotalJointIcon.svg" width="32" height="32">  The total joint command creates a total joint object.  A dialog box opens to input the joint parameters.  At the top left is a combobox where you choose the first node(node1) for the joint.  Just below the node  1 combobox is a combobox, labeled "node 1 LCS pos. offset and orient", to choose an LCS that defines the position offset and position orientation for node 1.  Below this is the comobox labeled, "node 1 LCS rotation orientation", to choose an LCS defining the rotation orientation for node 1.  At the top right is a combobox where you choose the seond node(node2) for the joint.  Just below the node 2 combobox is a combobox, labeled "node 2 LCS pos. offset and orient", to choose an LCS that defines the position offset and position orientation for node 2.  Below this is the comobox labeled, "node 2 LCS rotation orientation", to choose an LCS defining the rotation orientation for node 2.  There are 4 rows of three check boxes;  The first row indicates which axes the position relative to the node 1 position LCS chosen above is constrained.  If the box is checked, the node in that axis is constrained.  The next row is to impose a velocity of the axis checked. the axis for the position must not be checked.  The bottom two rows of check boxes are to constrain rotation and impose angular velocity in the directions of the node 1 LCS rotation orientation chosen.   
 <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/screenshots/total_joint.JPG" width="450" height="350">     
 
 
