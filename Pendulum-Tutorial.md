@@ -1,7 +1,7 @@
 
 **Set up the workbench**
 
-You will need FreeCAD v0.17.?  
+You will need FreeCAD v0.19.?  
 From Github go to the MBDynFCwb repository.    
 https://github.com/mfasano727/MBDynFCwb  
 go to the asm4 branch of the repository. It is the default branch.   
