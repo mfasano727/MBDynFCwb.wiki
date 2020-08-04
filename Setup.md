@@ -1,6 +1,9 @@
 ## Prerequisite
-You will need FreeCAD v0.19.18353 or greater.   
-If you don't have Assembly4 use the add-on manager to install the Assembly4 workbench. (see https://wiki.freecadweb.org/External_workbenches for detailed informations)
+- FreeCAD v0.19.18353 or greater.   
+- Assembly4 enabled (use the add-on manager to install the Assembly4 workbench, see https://wiki.freecadweb.org/External_workbenches for more informations)  
+- MBDyn v1.7.2 or greater:  
+    * Windows compiled version: http://www.aero.polimi.it/masarati/Download/mbdyn/mbdyn-1.7.2-win32.zip  
+    * Installation from source [here](https://www.mbdyn.org/?Software_Installation)
 
 ## Install the workbench
 1. From Github get the MBDynFCwb repository <https://github.com/mfasano727/MBDynFCwb/tree/asm4>:
