@@ -1,5 +1,7 @@
 ## Prerequisite
 You will need FreeCAD v0.19.18353 or greater.
+If you don't have Assembly4 use the add-on manager to install the Assembly4 workbench.
+
 ## Install the workbench
 1. From Github get the MBDynFCwb repository <https://github.com/mfasano727/MBDynFCwb/tree/asm4>:
 1. Go to the asm4 branch of the repository (default branch).
