@@ -1,19 +1,3 @@
-Set up the workbench  
-You will need FreeCAD v0.19.18353 or greater.  
-From Github go to the MBDynFCwb repository.  
-https://github.com/mfasano727/MBDynFCwb  
-go to the asm4 branch of the repository. It is the default branch.  
-Download the zip file. Extract the files.    
-Open the folder "MBDynFCwb-asm4" in it is another folder named "MBDynFCwb-asm4" move this folder to the Mod folder of FreeCAD.   
-Activate the MBBDyn workbenches.  
-Go on the preference page by selecting  the edit menu and choose "preferences"   
-Scroll down on the left panel and select MBDyn     
-Go to the solver tab on the right panel  
-Give a name to your solver and add the path of the MBDyn executable(including binary) then click the + button  
-Select the default solver Leave the "use wsl" unchecked  
-Accept the modification (ok or apply)  
-Start with a FreeCAD model   
-
 <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/icons/IVP_icon.svg" width="32" height="32">  This command will open a tabbed dialogbox.
 * The first tab is for input of initial values and optionally the solver type.
 * The gravity tab lets you set the gravity parameters both uniform and central
