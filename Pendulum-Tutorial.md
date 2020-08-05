@@ -1,6 +1,8 @@
 **Note:** If you use MBDyn workbench for the first time make sure you have properly define a solver by follow those [**instructions**](https://github.com/mfasano727/MBDynFCwb/wiki/Setup)\
 **Note:** Each time [workbench name] apears you should activate it.
  
+**Problem description:**  
+<img src="https://github.com/mfasano727/MBDynFCwb/blob/media/pend%20tutorial/Dble_Pend_Desc.png" width="200" height="200">
 
 # A. ASSEMBLY CREATION
 **I. Create the template assembly [Assembly4 workbench].**
