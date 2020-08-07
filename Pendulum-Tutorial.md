@@ -19,6 +19,7 @@ select the part "rod".
 1. create a sketch in the xy plane.  
 1. Draw a square 10mm by 10mm and constrain it so a lower left corner of the square is at the origin.  
 1. **Pad** the square sketch in the positive z direction 100mm.  
+1. If the new Body is not include in the Rod part, drag and drop it on the rod part.
 
 **III. Place parts in the assembly [Assembly4 workbench].**
 1. Creation of LCS "LCS_1
