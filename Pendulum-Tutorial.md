@@ -25,7 +25,7 @@ select the part "rod".
     1. Select the rod part in the model tree.  
     1. Create local coordinate system(LCS) using the command <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/pend%20tutorial/asm4_icons/CoordinateSystem.svg" width="18" height="18">.\
          It will prompt for a name, call it "LCS_1".  
-    1. Change the position/orientqtion of the LCS
+    1. Change the position/orientation of the LCS
         * Right click on LCS_1 and select **edit datum** in the popup menu.   
         * Select a reference with the **selection...** button:  Select the face of the rod at the xy plane in the view screen.  
             In the text field to the right of the button it will say something like "Pad:Face5".  
@@ -48,7 +48,6 @@ select the part "rod".
 1. with the **Model** selected, create another LCS named "**LCS_gnd**"
     * edit the LCS:
         * reference=LCS_Origin (can be selected from the model tree)
-        * "In x-direction" = 5.0 mm "In y-direction" = 5.0 mm
         * "In x-direction" = 5.0 mm "In y-direction" = 5.0 mm
         *  No need to change the rotation about any axis so its orientation matches the global orientation.
     <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/pend%20tutorial/edit_LCS_gnd.JPG" width="400" height="500">  
