@@ -1,5 +1,6 @@
 **Note:** If you use MBDyn workbench for the first time make sure you have properly define a solver by follow those [**instructions**](https://github.com/mfasano727/MBDynFCwb/wiki/Setup)\
-**Note:** Each time [workbench name] apears you should activate it.
+**Note:** Each time [workbench name] apears you should activate it.  
+**Note:** Note that freecad use unit for a lot of stuff (position, mass,...). However, mbdyn workbench does not use unit at the moment so input value should be chosen accordingly to your freecad model.
  
 **Problem description:**  
 <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/pend%20tutorial/Dble_Pend_Desc.png" width="200" height="200">
@@ -92,7 +93,8 @@ select the part "rod".
     *  Click the **Set Initial Values** Button. This creates a group called MBDyn in the model tree.  
     *  Go to the Gravity tab in the Configure MBDyn dialog box.  
     *  Check the Add Gravity checkbox.  
-    *  Select Uniform in the combobox to set to uniform gravity.  
+    *  Select Uniform in the combobox to set to uniform gravity. 
+    *  Put a value of **9810 mm/s^2 **
     *  In the Direction group set X: to 0, Y: to 0, and Z: to 1.  
     *  Click the **Set Gravity** button.  
 <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/pend%20tutorial/set_IVP.JPG" width="400" height="500"> <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/pend%20tutorial/set_gravity.JPG" width="400" height="500">  
