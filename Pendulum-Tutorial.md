@@ -94,7 +94,7 @@ select the part "rod".
     *  Go to the Gravity tab in the Configure MBDyn dialog box.  
     *  Check the Add Gravity checkbox.  
     *  Select Uniform in the combobox to set to uniform gravity. 
-    *  Put a value of **9810 mm/s^2 **
+    *  Put a value of **9.810**
     *  In the Direction group set X: to 0, Y: to 0, and Z: to 1.  
     *  Click the **Set Gravity** button.  
 <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/pend%20tutorial/set_IVP.JPG" width="400" height="500"> <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/pend%20tutorial/set_gravity.JPG" width="400" height="500">  
