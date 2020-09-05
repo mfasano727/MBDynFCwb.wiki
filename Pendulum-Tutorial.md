@@ -14,7 +14,7 @@
 1. Create a Part using Assembly4 "**create part**" command.\
     1. <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/pend%20tutorial/asm4_icons/Asm4_Part.svg" width="18" height="18"> Call it "rod".\
         A new part will be in the Parts group at the top of the model tree.  
-select the part "rod".
+select the part "rod".  Make sure the "rod" is in bold type to be sure it is selected.  
 
 **II. Create the rod geometry [Part design workbench].**  
 1. create a sketch in the xy plane.  
