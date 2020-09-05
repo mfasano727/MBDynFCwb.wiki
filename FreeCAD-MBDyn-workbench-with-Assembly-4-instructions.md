@@ -1,5 +1,5 @@
 <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/icons/IVP_icon.svg" width="32" height="32">  This command will open a tabbed dialogbox.
-* The first tab is for input of initial values and optionally the solver type.
+* The first tab is for input of initial values and optionally the solver type. The OK button will create an a object Group called "MBDyn" with sub groups to hold objects of MBDyn Entities Nodes, References, Drive callers, and Elements.  In the group Elements there are subgroups Bodies, Joints, and Forces.  an object "initial values"  with properties with the values specified in the dialog.
 * The gravity tab lets you set the gravity parameters both uniform and central
 * The control data and force tabs are unused
 
