@@ -15,8 +15,11 @@
     1. <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/pend%20tutorial/asm4_icons/Asm4_Part.svg" width="18" height="18"> Call it "rod".\
         A new part will be in the Parts group at the top of the model tree.  
 select the part "rod".  Make sure the "rod" is in bold type to be sure it is selected.  
+    1. <img src=https://github.com/mfasano727/MBDynFCwb/blob/media/pend%20tutorial/asm4_icons/Asm4_Body.svg width="18" height="18"> creates a body in the part "crank". 
 
 **II. Create the rod geometry [Part design workbench].**  
+1. double click the body in part "rod" and the task pannel will show.
+1. select create sketch.
 1. create a sketch in the xy plane.  
 1. Draw a square 10mm by 10mm and constrain it so a lower left corner of the square is at the origin.  
 1. **Pad** the square sketch in the positive z direction 100mm.  
