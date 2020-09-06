@@ -19,4 +19,4 @@ select the part "crank".  Make sure the "crank" is in bold type to be sure it is
 1. If the new Body is not included in the Rod part, drag and drop it to the rod part.
 1. With the body selected, create a sketch in the XY plane.
 1. In the sketch crate 2 circles 2mm radius along the y axis 4mm and 26mm from the origin.
-1. exit the sktcher and create a pocket fro the sketch.  Choose semitric to plane and through all for the pocket.
+1. exit the sketcher and create a pocket fro the sketch.  Choose symmetric to plane and through all for the pocket.
