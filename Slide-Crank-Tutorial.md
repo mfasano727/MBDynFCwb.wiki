@@ -10,10 +10,12 @@
 select the part "rod".  Make sure the "crank" is in bold type to be sure it is selected.  
     1. <img src=https://github.com/mfasano727/MBDynFCwb/blob/media/pend%20tutorial/asm4_icons/Asm4_Body.svg width="18" height="18"> creates a body in the part "crank".
 
-**II. Create the rod geometry [Part design workbench].**  
-1. double click the body in part "crank" and the task pannel will show.
+**II. Create the crank geometry [Part design workbench].**  
+1. double click the body in part "crank" and the task panel will show.
 1. select create sketch.
 1. create a sketch in the xy plane.  
 1. Draw a rectangle 5mm by 10mm and constrain it so a long side is centered on the x axis.  
 1. **Pad** the rectangular sketch in the positive z direction 30mm.  
 1. If the new Body is not included in the Rod part, drag and drop it to the rod part.
+1. With the body selected, create a sketch in the XY plane.
+1. In the sketch crate 2 circles 2mm radius along the y axis 4mm and 26mm from the origin.
