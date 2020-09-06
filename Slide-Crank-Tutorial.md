@@ -7,7 +7,7 @@
 1. Create a Part using Assembly4 "**create part**" command.\
     1. <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/pend%20tutorial/asm4_icons/Asm4_Part.svg" width="18" height="18"> Call it "crank".\
         A new part will be in the Parts group at the top of the model tree.  
-select the part "rod".  Make sure the "crank" is in bold type to be sure it is selected.  
+select the part "crank".  Make sure the "crank" is in bold type to be sure it is selected.  
     1. <img src=https://github.com/mfasano727/MBDynFCwb/blob/media/pend%20tutorial/asm4_icons/Asm4_Body.svg width="18" height="18"> creates a body in the part "crank".
 
 **II. Create the crank geometry [Part design workbench].**  
@@ -19,3 +19,4 @@ select the part "rod".  Make sure the "crank" is in bold type to be sure it is s
 1. If the new Body is not included in the Rod part, drag and drop it to the rod part.
 1. With the body selected, create a sketch in the XY plane.
 1. In the sketch crate 2 circles 2mm radius along the y axis 4mm and 26mm from the origin.
+1. exit the sktcher and create a pocket fro the sketch.  Choose semitric to plane and through all for the pocket.
