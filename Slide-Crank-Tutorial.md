@@ -22,7 +22,7 @@ select the part "crank".  Make sure the "crank" is in bold type to be sure it is
 1. exit the sketcher and create a pocket from the sketch.  Choose symmetric to plane and through all for the pocket.
 
 **IV. Create the Local Coordinate Systems for the crank part [Assembly4 workbench].**
-1. Creation of LCS "LCS_crnk_1
+1. Creation of LCS "LCS_crnk_1"
     1. Select the crank part in the model tree.  
     1. Create local coordinate system(LCS) using the command <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/pend%20tutorial/asm4_icons/CoordinateSystem.svg" width="18" height="18">.\
          It will prompt for a name, call it "LCS_crnk_1".  
@@ -34,8 +34,8 @@ select the part "crank".  Make sure the "crank" is in bold type to be sure it is
         * Click OK button at the top of the task panel to finish.\
     <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/pend%20tutorial/edit_LCS_1.JPG" width="400" height="500">
 
-1. Creation of LCS "LCS_crnk_2
-    * Follow the previous step (reference = face of hole of the hole far frm the origin ("Pocket:Face8")
+1. Creation of LCS "LCS_crnk_2"
+    * Follow the previous step (reference = face of hole of the hole far from the origin ("Pocket:Face8")
     *  No need to change the rotation about any axis so its orientation matches the global orientation.  
     <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/pend%20tutorial/edit_LCS_2.JPG" width="400" height="500">
 
@@ -48,10 +48,28 @@ select the part "conn".  Make sure the "conn" is in bold type to be sure it is s
 **V. Create the conn geometry [Part design workbench].**  
 1. double click the body in part "conn" and the task panel will show.
 1. select create sketch.
-1. create a sketch in the xy plane.  
-1. Draw a rectangle -5mm by 10mm and constrain it so a long side is centered on the x axis.  
-1. **Pad** the rectangular sketch in the positive z direction 1000mm.  
+1. create a sketch in the xz plane.  
+1. Draw a rectangle -5mm by 10mm and constrain it so a long side is centered on the x axis and on the z axis.  
+1. **Pad** the rectangular sketch in the positive y direction 1000mm.  
 1. If the new Body is not included in the conn part, drag and drop it to the conn part.
 1. With the body selected, create a sketch in the XY plane.
 1. In the sketch crate 2 circles 2mm radius along the y axis 4mm and 96mm from the origin.
-1. exit the sketcher and create a pocket fro the sketch.  Choose symmetric to plane and through all for the pocket.
+1. exit the sketcher and create a pocket from the sketch.  Choose symmetric to plane and through all for the pocket.
+
+**VI. Create the Local Coordinate Systems for the crank part [Assembly4 workbench].**
+1. Creation of LCS "LCS_conn_1"
+    1. Select the crank part in the model tree.  
+    1. Create local coordinate system(LCS) using the command <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/pend%20tutorial/asm4_icons/CoordinateSystem.svg" width="18" height="18">.\
+         It will prompt for a name, call it "LCS_conn_1".  
+    1. Change the position/orientation of the LCS
+        * Right click on LCS_conn_1 and select **edit datum** in the popup menu.   
+        * Select a reference with the **selection...** button:  Select the face of the hole closest to the origin in the view screen.  
+            In the text field to the right of the button it will say something like "Pocket:Face7".  
+        * The LCS_conn_1 should be positioned at the middle of the hole.        
+        * Click OK button at the top of the task panel to finish.\
+    <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/pend%20tutorial/edit_LCS_1.JPG" width="400" height="500">
+
+1. Creation of LCS "LCS_conn_2"
+    * Follow the previous step (reference = face of hole of the hole far from the origin ("Pocket:Face8")
+    *  No need to change the rotation about any axis so its orientation matches the global orientation.  
+    <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/pend%20tutorial/edit_LCS_2.JPG" width="400" height="500">
