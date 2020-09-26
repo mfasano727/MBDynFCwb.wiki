@@ -56,7 +56,7 @@ select the part "conn".  Make sure the "conn" is in bold type to be sure it is s
 1. In the sketch crate 2 circles 2mm radius along the y axis 4mm and 96mm from the origin.
 1. exit the sketcher and create a pocket from the sketch.  Choose symmetric to plane and through all for the pocket.
 
-**VI. Create the Local Coordinate Systems for the crank part [Assembly4 workbench].**
+**VI. Create the Local Coordinate Systems for the conn part [Assembly4 workbench].**
 1. Creation of LCS "LCS_conn_1"
     1. Select the crank part in the model tree.  
     1. Create local coordinate system(LCS) using the command <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/pend%20tutorial/asm4_icons/CoordinateSystem.svg" width="18" height="18">.\
@@ -91,7 +91,7 @@ select the part "slide".  Make sure the "slide" is in bold type to be sure it is
 1. In the sketch crate  circle 2mm radius along the y axis 4mm from the origin.
 1. exit the sketcher and create a pocket from the sketch.  Choose symmetric to plane and through all for the pocket.
 
-**VI. Create the Local Coordinate Systems for the crank part [Assembly4 workbench].**
+**IX. Create the Local Coordinate Systems for the slide part [Assembly4 workbench].**
 1. Creation of LCS "LCS_slide_1"
     1. Select the crank part in the model tree.  
     1. Create local coordinate system(LCS) using the command <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/pend%20tutorial/asm4_icons/CoordinateSystem.svg" width="18" height="18">.\
@@ -107,7 +107,7 @@ select the part "slide".  Make sure the "slide" is in bold type to be sure it is
 **IMPORTANT:** At this point you need to Save the file, I called it "slide_crank", close it and reopen the file. Don't skip this step. App::Link feature needs this.  
 
 
-**IX. Build the assembly [Assembly4 workbench].**  
+**X. Build the assembly [Assembly4 workbench].**  
 1. with the **Model** selected, create another LCS named "**LCS_gnd**"
     * edit the LCS:
         * reference=LCS_Origin (can be selected from the model tree)
