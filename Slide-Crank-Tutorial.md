@@ -35,7 +35,7 @@ select the part "crank".  Make sure the "crank" is in bold type to be sure it is
     <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/pend%20tutorial/edit_LCS_1.JPG" width="400" height="500">
 
 1. Creation of LCS "LCS_crnk_2"
-    * Follow the previous step (reference = face of hole of the hole far from the origin ("Pocket:Face8")
+    * Follow the previous step (reference = face of hole of the hole far from the origin ("Pocket:Face6")
     *  No need to change the rotation about any axis so its orientation matches the global orientation.  
     <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/pend%20tutorial/edit_LCS_2.JPG" width="400" height="500">
 
@@ -104,3 +104,30 @@ select the part "slide".  Make sure the "slide" is in bold type to be sure it is
         * Click OK button at the top of the task panel to finish.\
     <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/pend%20tutorial/edit_LCS_1.JPG" width="400" height="500">
 
+**IMPORTANT:** At this point you need to Save the file, I called it "slide_crank", close it and reopen the file. Don't skip this step. App::Link feature needs this.  
+
+
+**IX. Build the assembly [Assembly4 workbench].**  
+1. with the **Model** selected, create another LCS named "**LCS_gnd**"
+    * edit the LCS:
+        * reference=LCS_Origin (can be selected from the model tree)
+        *  No need to change the rotation about any axis so its orientation matches the global orientation.
+    <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/pend%20tutorial/edit_LCS_gnd.JPG" width="400" height="500">  
+
+1. Insert a part in the assembly using the command <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/pend%20tutorial/asm4_icons/Link_Part.svg" width="18" height="18">.  
+    *  In the task panel there is a list of parts available. Select to highlight rod listed as "slide_crank#crank".  
+    *  Name the link in the field at the bottom of the task panel. call it "crank001".  
+       Attach the link with the command.<img src="https://github.com/mfasano727/MBDynFCwb/blob/media/pend%20tutorial/asm4_icons/Place_Link.svg" width="18" height="18">  
+    *  In the task panel. at the top there is a text field with "crank001" in it.  
+    *  Below that is a combobox. pull down the list and select "Parent Assembly".  
+    *  On the left there is a list of of LCSs associated with crank001. select "LCS_crnk_1".  
+    *  On the right there is a list of of LCSs associated with the parent assembly. select "LCS_gnd".  
+    *  Click OK button at the top of the task panel to finish.  
+    <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/pend%20tutorial/place_link1.JPG" width="400" height="500">  
+
+2. Place the part **crank001** by editing the Attachment Offset property.   
+    *  In the property view panel double click the "**...**" to the right of the Attachment Offset property.  
+    *  The task panel will show a placement editor.  
+    *  In the field labeled "z-axis:", type "-2.5mm" to have it offset -2.5mm along z-axis.   
+    *  Click OK button at the top of the task panel to finish.  
+    <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/pend%20tutorial/prop_view.png" width="400" height="500"> <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/pend%20tutorial/attach_offset.JPG" width="400" height="500">  
