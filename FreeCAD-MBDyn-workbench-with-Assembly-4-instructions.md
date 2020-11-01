@@ -1,3 +1,15 @@
+<img src="https://github.com/mfasano727/MBDynFCwb/blob/media/icons/MBDyn_Tree_cmd.svg" width="32" height="32"> **Tree Layout Creation**   
+This is the first command to use when creating a new MBDyn project.  
+This command create a tree structure for all future MBDyn object.  
+Note: Actually some folder are not used (under developpement)  
+                              **Insert image**
+
+<img src="https://github.com/mfasano727/MBDynFCwb/blob/media/icons/MBDyn_AddSim_cmd.svg" width="32" height="32"> **Simulation Creation**  
+* This command show a utility windows to create a new simulation.
+* The simulation will be located in the **simulations** folder.
+
+
+**---------------------------------------------------------------------------------------------------**  
 <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/icons/IVP_icon.svg" width="32" height="32">  This command will open a tabbed dialogbox.
 * The first tab is for input of initial values and optionally the solver type. The OK button will create an a object Group called "MBDyn" with sub groups to hold objects of MBDyn Entities Nodes, References, Drive callers, and Elements.  In the group Elements there are subgroups Bodies, Joints, and Forces.  an object "initial_values"  with properties with the values specified in the dialog.
 * The gravity tab lets you set the gravity parameters both uniform and central
