@@ -118,3 +118,6 @@ The output files MBDyn writes will be in the selected folder.
 This command will start an animation of the FreeCAD model from the output of the MBDyn simulation.  A dialog box opens where you will select an MBDyn output file; the "Browse button will open a file dialog box allowing you to choose a file.  The "OK" button will start the animation.  Only the .mov file is used for the animation at this time.
 
 <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/screenshots/PostProcess.JPG" width="450" height="350">
+
+<img src="https://github.com/mfasano727/MBDynFCwb/blob/media/screenshots/Postprocessing_toolbar.PNG">**Postprocessing toolbar**
+This toolbar is still a work in progress and therefore not used at the moment.
