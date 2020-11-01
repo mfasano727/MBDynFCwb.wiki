@@ -89,7 +89,7 @@ select the part "rod".  Make sure the "rod" is in bold type to be sure it is sel
 1. Create an MBDyn model with the **create tree layout** command <img src="https://github.com/mfasano727/MBDynFCwb/blob/asm4/icons/MBDyn_Tree_cmd.svg" width="18" height="18">.  
 There are groups created called "References", "Nodes", "Bodies", and "Elements".  In the Reference group is an object "global_reference". In the Elements group are three groups called "Bodies", "Joints", "Loads", "Drive_callers" and "Simulations".  
 2. Create a new simulation with the command <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/icons/MBDyn_AddSim_cmd.svg" width="18" height="18">.  
-A tabbed dialog box will open. The "Genera tabb will allow you to give the simulation a name. The "Problem" tab allows you to input initia values for the simulation. set the values bellow.
+A tabbed dialog box will open. The "General tab will allow you to give the simulation a name. The "Problem" tab allows you to input initia values for the simulation. set the values bellow.
     *  Set the Initial Time to 0.0.   
     *  Set the Final Time to 30.0.  
     *  Set the Time Step to 0.10.  
