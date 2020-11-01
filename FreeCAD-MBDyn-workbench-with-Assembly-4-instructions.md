@@ -119,5 +119,5 @@ This command will start an animation of the FreeCAD model from the output of the
 
 <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/screenshots/PostProcess.JPG" width="450" height="350">
 
-<img src="https://github.com/mfasano727/MBDynFCwb/blob/media/screenshots/Postprocessing_toolbar.PNG">**Postprocessing toolbar**
+<img src="https://github.com/mfasano727/MBDynFCwb/blob/media/screenshots/Postprocessing_toolbar.PNG">**Postprocessing toolbar**  
 This toolbar is still a work in progress and therefore not used at the moment.
