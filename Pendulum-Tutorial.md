@@ -86,13 +86,19 @@ select the part "rod".  Make sure the "rod" is in bold type to be sure it is sel
 ***
 # B. MBDYN MODEL CREATION
 **I. MBDyn Tree view model creation [MBDyn Workbench]**       
-1. Create an MBDyn model with the **initial value problem** command <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/icons/IVP_icon.svg" width="18" height="18">.  
+1. Create an MBDyn model with the **create tree layout** command <img src="https://github.com/mfasano727/MBDynFCwb/blob/asm4/icons/MBDyn_Tree_cmd.svg" width="18" height="18">.  
+There are groups created called "References", "Nodes", "Bodies", and "Elements".  In the Reference group is an object "global_reference". In the Elements group are three groups called "Bodies", "Joints", "Loads", "Drive_callers" and "Simulations".  
+2. Create a new simulation with the command <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/icons/MBDyn_AddSim_cmd.svg" width="18" height="18">.  
+A tabbed dialog box will open. The "Genera tabb will allow you to give the simulation a name. The "Problem" tab allows you to input initia values for the simulation. set the values bellow.
     *  Set the Initial Time to 0.0.   
     *  Set the Final Time to 30.0.  
     *  Set the Time Step to 0.10.  
     *  Set the Max Iterations to 4.  
     *  Set the Tolerance to 0.001.  
     *  Set the Der. Tolerance to .005.  
+<img src="https://github.com/mfasano727/MBDynFCwb/blob/media/pend%20tutorial/sim_gen.JPG" width="400" height="500"> <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/pend%20tutorial/sim_IVP.JPG" width="400" height="500">    
+
+3. Add gravity by selecting the **Add gravity command**  
     *  Click the **Set Initial Values** Button. This creates a group called MBDyn in the model tree.  
     *  Go to the Gravity tab in the Configure MBDyn dialog box.  
     *  Check the Add Gravity checkbox.  
@@ -100,7 +106,7 @@ select the part "rod".  Make sure the "rod" is in bold type to be sure it is sel
     *  Put a value of **9.810**
     *  In the Direction group set X: to 0, Y: to 0, and Z: to 1.  
     *  Click the **Set Gravity** button.  
-<img src="https://github.com/mfasano727/MBDynFCwb/blob/media/pend%20tutorial/set_IVP.JPG" width="400" height="500"> <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/pend%20tutorial/set_gravity.JPG" width="400" height="500">  
+<img src="https://github.com/mfasano727/MBDynFCwb/blob/media/pend%20tutorial/set_IVP.JPG" width="400" height="500"> <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/pend%20tutorial/sim_IVP.JPG" width="400" height="500">  
 
 At this point in the MBDyn group has an objects "integration method", "initial values", and "gravity".  There are groups called "References", "Nodes", "Bodies", and "Elements".  In the Reference group is an object "global_reference". In the Elements group are three groups called "Bodies", "Joints", and "Forces".
 
