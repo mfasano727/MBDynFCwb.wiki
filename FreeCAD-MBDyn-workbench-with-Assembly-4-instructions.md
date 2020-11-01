@@ -29,7 +29,7 @@ The Windows is divided in 3 tabs:
 
 **Gravity field**  
 * This command show a utility window to create/ edit the gravity field
-https://github.com/mfasano727/MBDynFCwb/blob/media/screenshots/Gravity_field.PNG
+<img src="https://github.com/mfasano727/MBDynFCwb/blob/media/screenshots/Gravity_field.PNG" width="300" height="350">
  
 <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/icons/rigidbody_icon.svg" width="32" height="32"> **Rigid Body Creation**  
 This command creates a rigid body scripted object and a node object.
