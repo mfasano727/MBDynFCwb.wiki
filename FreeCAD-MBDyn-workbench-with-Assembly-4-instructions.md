@@ -3,12 +3,13 @@ This is the first command to use when creating a new MBDyn project.
 This command create a tree structure for all future MBDyn object.  
 Notes:
 * Actually some folder are not used (under developpement),  
-* Contqiners logo are temporary.  
+* Containers logo are temporary.  
 <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/screenshots/Create_Tree_Layout.png" width="500" height="200">  
 
 <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/icons/MBDyn_AddSim_cmd.svg" width="32" height="32"> **Simulation Creation**  
 * This command show a utility windows to create a new simulation.
-* The simulation will be located in the **simulations** folder.
+* The simulation will be located in the **simulations** folder.  
+* Any existing simulation can be edited at any time by right click on it and select "edit" option.
 
 
 The Windows is divided in 3 tabs:
