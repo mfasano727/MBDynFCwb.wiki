@@ -98,17 +98,12 @@ A tabbed dialog box will open. The "Genera tabb will allow you to give the simul
     *  Set the Der. Tolerance to .005.  
 <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/pend%20tutorial/sim_gen.JPG" width="400" height="500"> <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/pend%20tutorial/sim_IVP.JPG" width="400" height="500">    
 
-3. Add gravity by selecting the **Add gravity command**  
-    *  Click the **Set Initial Values** Button. This creates a group called MBDyn in the model tree.  
-    *  Go to the Gravity tab in the Configure MBDyn dialog box.  
-    *  Check the Add Gravity checkbox.  
+3. Add gravity by selecting the **Add gravity command** a dialog box opens 
     *  Select Uniform in the combobox to set to uniform gravity. 
-    *  Put a value of **9.810**
+    *  Put a value of **9.810** for the gravitational acceleration.
     *  In the Direction group set X: to 0, Y: to 0, and Z: to 1.  
-    *  Click the **Set Gravity** button.  
-<img src="https://github.com/mfasano727/MBDynFCwb/blob/media/pend%20tutorial/set_IVP.JPG" width="400" height="500"> <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/pend%20tutorial/sim_IVP.JPG" width="400" height="500">  
-
-At this point in the MBDyn group has an objects "integration method", "initial values", and "gravity".  There are groups called "References", "Nodes", "Bodies", and "Elements".  In the Reference group is an object "global_reference". In the Elements group are three groups called "Bodies", "Joints", and "Forces".
+    *  Click the **OK** button.  
+<img src="https://github.com/mfasano727/MBDynFCwb/blob/media/pend%20tutorial/add_gravity.JPG" width="400" height="500"> <img 
 
 **II. Create the MBDyn model[MBDyn Workbench]**  
 1. Create a body element for the **rod1** with the command <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/icons/rigidbody_icon.svg" width="18" height="18">.   
