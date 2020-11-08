@@ -121,7 +121,7 @@ select the part "slide".  Make sure the "slide" is in bold type to be sure it is
     *  Name the link in the field at the bottom of the task panel. call it "crank001".  
        Attach the link with the command.<img src="https://github.com/mfasano727/MBDynFCwb/blob/media/pend%20tutorial/asm4_icons/Place_Link.svg" width="18" height="18">  
     *  In the task panel. at the top there is a text field with "crank001" in it.  
-    *  Below that is a combobox. pull down the list and select "Parent Assembly".  
+    *  Below that is a combobox labeled "attached to". pull down the list and select "Parent Assembly".  
     *  On the left there is a list of of LCSs associated with crank001. select "LCS_crnk_1".  
     *  On the right there is a list of of LCSs associated with the parent assembly. select "LCS_gnd".  
     *  Click OK button at the top of the task panel to finish.  
@@ -139,7 +139,7 @@ select the part "slide".  Make sure the "slide" is in bold type to be sure it is
     *  Name the link in the field at the bottom of the task panel. call it "conn001".  
        Attach the link with the command.<img src="https://github.com/mfasano727/MBDynFCwb/blob/media/pend%20tutorial/asm4_icons/Place_Link.svg" width="18" height="18">  
     *  In the task panel. at the top there is a text field with "conn001" in it.  
-    *  Below that is a combobox. pull down the list and select "crank001".  
+    *  Below that is a comboboxlabeled "attached to". pull down the list and select "crank001".  
     *  On the left there is a list of of LCSs associated with conn001. select "LCS_conn_1".  
     *  On the right there is a list of of LCSs associated with the crank001. select "LCS_crank_1".  
     *  Click OK button at the top of the task panel to finish.  
