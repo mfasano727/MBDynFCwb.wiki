@@ -116,7 +116,7 @@ select the part "slide".  Make sure the "slide" is in bold type to be sure it is
         *  No need to change the rotation about any axis so its orientation matches the global orientation.
     <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/pend%20tutorial/edit_LCS_gnd.JPG" width="400" height="500">  
 
-2. Insert a part in the assembly using the command <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/pend%20tutorial/asm4_icons/Link_Part.svg" width="18" height="18">.  
+2. Insert the crank part in the assembly using the command <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/pend%20tutorial/asm4_icons/Link_Part.svg" width="18" height="18">.  
     *  In the task panel there is a list of parts available. Select to highlight rod listed as "slide_crank#crank".  
     *  Name the link in the field at the bottom of the task panel. call it "crank001".  
        Attach the link with the command.<img src="https://github.com/mfasano727/MBDynFCwb/blob/media/pend%20tutorial/asm4_icons/Place_Link.svg" width="18" height="18">  
@@ -132,4 +132,22 @@ select the part "slide".  Make sure the "slide" is in bold type to be sure it is
     *  The task panel will show a placement editor.  
     *  In the field labeled "z-axis:", type "-2.5mm" to have it offset -2.5mm along z-axis.   
     *  Click OK button at the top of the task panel to finish.  
-    <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/pend%20tutorial/prop_view.png" width="400" height="500"> <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/slide%20tutorial/crank_attach.JPG" width="400" height="500">  
+    <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/pend%20tutorial/prop_view.png" width="400" height="500"> <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/slide%20tutorial/crank_attach.JPG" width="400" height="500">   
+
+2. Insert the conn part in the assembly using the command <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/pend%20tutorial/asm4_icons/Link_Part.svg" width="18" height="18">.  
+    *  In the task panel there is a list of parts available. Select to highlight rod listed as "slide_crank#conn".  
+    *  Name the link in the field at the bottom of the task panel. call it "conn001".  
+       Attach the link with the command.<img src="https://github.com/mfasano727/MBDynFCwb/blob/media/pend%20tutorial/asm4_icons/Place_Link.svg" width="18" height="18">  
+    *  In the task panel. at the top there is a text field with "conn001" in it.  
+    *  Below that is a combobox. pull down the list and select "crank001".  
+    *  On the left there is a list of of LCSs associated with conn001. select "LCS_conn_1".  
+    *  On the right there is a list of of LCSs associated with the crank001. select "LCS_crank_1".  
+    *  Click OK button at the top of the task panel to finish.  
+    <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/pend%20tutorial/place_link1.JPG" width="400" height="500">  
+
+3. Place the part **conn001** by editing the Attachment Offset property.   
+    *  In the property view panel double click the "**...**" to the right of the Attachment Offset property.  
+    *  The task panel will show a placement editor.  
+    *  In the field labeled "z-axis:", type "5mm" to have it offset 5mm along z-axis.   
+    *  Click OK button at the top of the task panel to finish.  
+    <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/pend%20tutorial/prop_view.png" width="400" height="500"> <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/slide%20tutorial/crank_attach.JPG" width="400" height="500">   
