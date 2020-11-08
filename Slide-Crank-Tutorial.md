@@ -132,4 +132,4 @@ select the part "slide".  Make sure the "slide" is in bold type to be sure it is
     *  The task panel will show a placement editor.  
     *  In the field labeled "z-axis:", type "-2.5mm" to have it offset -2.5mm along z-axis.   
     *  Click OK button at the top of the task panel to finish.  
-    <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/pend%20tutorial/prop_view.png" width="400" height="500"> <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/slide%20tutorial/conn_attach.JPG" width="400" height="500">  
+    <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/pend%20tutorial/prop_view.png" width="400" height="500"> <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/slide%20tutorial/crank_attach.JPG" width="400" height="500">  
