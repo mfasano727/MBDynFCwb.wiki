@@ -175,3 +175,11 @@ select the part "slide".  Make sure the "slide" is in bold type to be sure it is
     *  Set the field labeled "Around z-axis:" to -10.0 deg
     *  Click OK button at the top of the task panel to finish.  
     <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/pend%20tutorial/prop_view.png" width="400" height="500"> <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/slide%20tutorial/slide_attach.JPG" width="400" height="500">   
+
+# D. MBDyn MODEL CREATION
+**I Create model tree.**
+1. create the MBBDyn model tree using the command  <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/icons/MBDyn_Tree_cmd.svg" width="18" height="18">.
+    *  A group called MBDyn_Workbench will appear in the FreeCAD model tree
+
+**II create ramp drive caller oject
+1. create the ramp drive caler using the command <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/icons/rampdriveIcon.svg" width="18" height="18">.
