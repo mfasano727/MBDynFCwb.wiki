@@ -152,6 +152,7 @@ select the part "slide".  Make sure the "slide" is in bold type to be sure it is
     *  In the property view panel double click the "**...**" to the right of the Attachment Offset property.  
     *  The task panel will show a placement editor.  
     *  In the field labeled "z-axis:", type "5mm" to have it offset 5mm along z-axis.   
+    *  Set the field labeled "Around z-axis:" to 10.0 deg
     *  Click OK button at the top of the task panel to finish.  
     <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/pend%20tutorial/prop_view.png" width="400" height="500"> <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/slide%20tutorial/conn_attach.JPG" width="400" height="500">   
 
@@ -167,9 +168,10 @@ select the part "slide".  Make sure the "slide" is in bold type to be sure it is
     *  Click OK button at the top of the task panel to finish.  
     <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/slide%20tutorial/place_slide.JPG" width="400" height="500">  
 
-1. Place the part **conn001** by editing the Attachment Offset property.   
+1. Place the part **slide001** by editing the Attachment Offset property.   
     *  In the property view panel double click the "**...**" to the right of the Attachment Offset property.  
     *  The task panel will show a placement editor.  
     *  In the field labeled "z-axis:", type "-5mm" to have it offset -5mm along z-axis.   
+    *  Set the field labeled "Around z-axis:" to -10.0 deg
     *  Click OK button at the top of the task panel to finish.  
     <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/pend%20tutorial/prop_view.png" width="400" height="500"> <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/slide%20tutorial/slide_attach.JPG" width="400" height="500">   
