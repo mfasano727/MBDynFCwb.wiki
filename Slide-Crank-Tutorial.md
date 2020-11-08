@@ -181,13 +181,29 @@ select the part "slide".  Make sure the "slide" is in bold type to be sure it is
 1. create the MBBDyn model tree using the command  <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/icons/MBDyn_Tree_cmd.svg" width="18" height="18">.
     *  A group called MBDyn_Workbench will appear in the FreeCAD model tree
 
-**II create ramp drive caller object**
-1. create the ramp drive caller using the command <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/icons/rampdriveIcon.svg" width="18" height="18">.
+**II Create ramp drive caller object**
+1. Create the ramp drive caller using the command. <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/icons/rampdriveIcon.svg" width="18" height="18">
     *  Set the slope to 2.0
     *  set initial time to 0.0
     *  Set final time to 1.0
     *  Set initial value to 0.0
-    <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/slide%20tutorial/ramp_dia.JPG" width="400" height="500">
+    <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/slide%20tutorial/ramp_dia.JPG" width="500" height="500">
+
+**III  Create body and node objects.**
+1.  Create the body and node objects for the crank using the command. <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/icons/rigidbody_icon.svg" width="18" height="18">
+    *  Choose part crank001 from the combobox.
+    *  Set the density to 0.01 g/mm.
+    *  Select OK to create the body object and node at the center of mass of the crank part.
+1.  Create the body and node objects for the connecting rod using the command. <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/icons/rigidbody_icon.svg" width="18" height="18">
+    *  Choose part conn001 from the combobox.
+    *  Set the density to 0.01 g/mm.
+    *  Select OK to create the body object and node at the center of mass of the conn001 part.
+1.  Create the body and node objects for the slide using the command. <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/icons/rigidbody_icon.svg" width="18" height="18">
+    *  Choose part slide001 from the combobox.
+    *  Set the density to 0.01 g/mm.
+    *  Select OK to create the body object and node at the center of mass of the slide001 part.
+<img src="https://github.com/mfasano727/MBDynFCwb/blob/media/slide%20tutorial/body_dia.JPG" width="500" height="400">
+
  
 
     
