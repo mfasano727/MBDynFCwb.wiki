@@ -181,5 +181,13 @@ select the part "slide".  Make sure the "slide" is in bold type to be sure it is
 1. create the MBBDyn model tree using the command  <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/icons/MBDyn_Tree_cmd.svg" width="18" height="18">.
     *  A group called MBDyn_Workbench will appear in the FreeCAD model tree
 
-**II create ramp drive caller oject
-1. create the ramp drive caler using the command <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/icons/rampdriveIcon.svg" width="18" height="18">.
+**II create ramp drive caller object**
+1. create the ramp drive caller using the command <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/icons/rampdriveIcon.svg" width="18" height="18">.
+    *  Set the slope to 2.0
+    *  set initial time to 0.0
+    *  Set final time to 1.0
+    *  Set initial value to 0.0
+    <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/slide%20tutorial/ramp_dia.JPG" width="400" height="500">
+ 
+
+    
