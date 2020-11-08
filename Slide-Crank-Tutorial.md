@@ -127,7 +127,7 @@ select the part "slide".  Make sure the "slide" is in bold type to be sure it is
     *  On the left there is a list of of LCSs associated with crank001. select "LCS_crnk_1".  
     *  On the right there is a list of of LCSs associated with the parent assembly. select "LCS_gnd".  
     *  Click OK button at the top of the task panel to finish.  
-    <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/pend%20tutorial/place_link1.JPG" width="400" height="500">
+    <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/slide%20tutorial/place_crank.JPG" width="400" height="500">
 
 1. Place the part **crank001** by editing the Attachment Offset property.   
     *  In the property view panel double click the "**...**" to the right of the Attachment Offset property.  
@@ -146,7 +146,7 @@ select the part "slide".  Make sure the "slide" is in bold type to be sure it is
     *  On the left there is a list of of LCSs associated with conn001. select "LCS_conn_1".  
     *  On the right there is a list of of LCSs associated with the crank001. select "LCS_crank_1".  
     *  Click OK button at the top of the task panel to finish.  
-    <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/pend%20tutorial/place_link1.JPG" width="400" height="500">  
+    <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/slide%20tutorial/place_conn.JPG" width="400" height="500">  
 
 1. Place the part **conn001** by editing the Attachment Offset property.   
     *  In the property view panel double click the "**...**" to the right of the Attachment Offset property.  
@@ -163,13 +163,13 @@ select the part "slide".  Make sure the "slide" is in bold type to be sure it is
     *  In the task panel. at the top there is a text field with "slide001" in it.  
     *  Below that is a combobox labeled "attached to". pull down the list and select "conn001".  
     *  On the left there is a list of of LCSs associated with conn001. select "LCS_slide_1".  
-    *  On the right there is a list of of LCSs associated with the conn001. select "LCS_conn_1".  
+    *  On the right there is a list of of LCSs associated with the conn001. select "LCS_conn_2".  
     *  Click OK button at the top of the task panel to finish.  
-    <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/pend%20tutorial/place_link1.JPG" width="400" height="500">  
+    <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/slide%20tutorial/place_slide.JPG" width="400" height="500">  
 
 1. Place the part **conn001** by editing the Attachment Offset property.   
     *  In the property view panel double click the "**...**" to the right of the Attachment Offset property.  
     *  The task panel will show a placement editor.  
-    *  In the field labeled "z-axis:", type "5mm" to have it offset 5mm along z-axis.   
+    *  In the field labeled "z-axis:", type "-5mm" to have it offset -5mm along z-axis.   
     *  Click OK button at the top of the task panel to finish.  
     <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/pend%20tutorial/prop_view.png" width="400" height="500"> <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/slide%20tutorial/slide_attach.JPG" width="400" height="500">   
