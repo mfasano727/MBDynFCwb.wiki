@@ -212,4 +212,4 @@ select the part "slide".  Make sure the "slide" is in bold type to be sure it is
     *  select "LCS_gnd" from the combobox labeled "choose LCS" 
     *  Select OK button to create node.
     *  This will be at the pivot of the crank.
-    
+    <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/slide%20tutorial/struct_node_dia.JPG" width="400" height="500">     
