@@ -222,4 +222,4 @@ select the part "slide".  Make sure the "slide" is in bold type to be sure it is
     *  Select "crank001|LCS_crk_1 z" from "Choose Z axis from LCS" combobox to assign axis of rotation.
     *  Select "ramp_1" from the "choose drive caller" combobox to set drive caller
     *  Select OK button to create axial rotation joint.  
-    <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/slide%20tutorial/rev_rotation.JPG" width="400" height="500">
+    <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/slide%20tutorial/rev_rotation.JPG" width="600" height="500">
