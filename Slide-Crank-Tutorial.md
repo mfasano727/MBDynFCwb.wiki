@@ -229,5 +229,5 @@ select the part "slide".  Make sure the "slide" is in bold type to be sure it is
     *  Select "conn001#LCS_conn_2 to crank001#LCS_crk_2" from "link constraint" combobox
     *  Select "choose LCS for axial rotation" radio button.  
     *  Select "conn001|LCS_conn_1 z" from "Choose Z axis from LCS" combobox to assign axis of rotation.
-    *  Select OK button to create axial rotation joint.  
+    *  Select OK button to create revolute hinge joint.  
     <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/slide%20tutorial/rev_hinge.JPG" width="600" height="500">
