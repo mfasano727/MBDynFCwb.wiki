@@ -223,3 +223,11 @@ select the part "slide".  Make sure the "slide" is in bold type to be sure it is
     *  Select "ramp_1" from the "choose drive caller" combobox to set drive caller
     *  Select OK button to create axial rotation joint.  
     <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/slide%20tutorial/rev_rotation.JPG" width="600" height="500">
+1.  Create revolute hinge joint using the command <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/icons/RevoluteHingeIcon.svg" width="18" height="18">. 
+    *  Select crank001|cm from the "node 1" comobox
+    *  Select conn|cm from the "node 2" comobox
+    *  Select "conn001#LCS_conn_2 to crank001#LCS_crk_2" from "link constraint" combobox
+    *  Select "choose LCS for axial rotation" radio button.  
+    *  Select "conn001|LCS_conn_1 z" from "Choose Z axis from LCS" combobox to assign axis of rotation.
+    *  Select OK button to create axial rotation joint.  
+    <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/slide%20tutorial/rev_hinge.JPG" width="600" height="500">
