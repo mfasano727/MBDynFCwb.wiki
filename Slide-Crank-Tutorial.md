@@ -204,6 +204,12 @@ select the part "slide".  Make sure the "slide" is in bold type to be sure it is
     *  Select OK to create the body object and node at the center of mass of the slide001 part.
 <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/slide%20tutorial/body_dia.JPG" width="500" height="400">
 
- 
-
+**IV  Create static node objects.** 
+1.  Create structural node with the command <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/icons/struct_node_icon.svg" width="18" height="18">
+    *  select "static" from the combobox labeled "structural node type"
+    *  select "select LCS" from the combobox labeled "choose input method"
+    *  select "Parrent Assembly" from the combobox labeled "choose part"
+    *  select "LCS_gnd" from the combobox labeled "choose LCS" 
+    *  Select OK button to create node.
+    *  This will be at the pivot of the crank.
     
