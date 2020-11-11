@@ -35,7 +35,8 @@ select the part "crank".  Make sure the "crank" is in bold type to be sure it is
             In the text field to the right of the button it will say something like "Pocket:Face7".  
         * The LCS_crnk_1 should be positioned at the middle of the hole.        
         * Click OK button at the top of the task panel to finish.\
-    <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/pend%20tutorial/edit_LCS_1.JPG" width="400" height="500">
+    <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/pend%20tutorial/edit_LCS_1.JPG" width="400" height="500">  <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/slide%20tutorial/LCS_crnk_1.JPG" width="800" height="500">
+
 
 1. Creation of LCS "LCS_crnk_2"
     * Follow the previous step (reference = face of hole of the hole far from the origin ("Pocket:Face6")
