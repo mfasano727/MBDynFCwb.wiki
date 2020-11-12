@@ -1,6 +1,6 @@
 * [**Home**](https://github.com/mfasano727/MBDynFCwb/wiki)
 * [**Installation**/First utilisation](https://github.com/mfasano727/MBDynFCwb/wiki/Setup)
-* **Preferences**
+* [**Preferences**](https://github.com/mfasano727/MBDynFCwb/wiki/Preferences)
     * [General](https://github.com/mfasano727/MBDynFCwb/wiki/Pendulum-Tutorial)
     * [Solvers](https://github.com/mfasano727/MBDynFCwb/wiki/Slide-Crank-Tutorial)
     * [Input File]
