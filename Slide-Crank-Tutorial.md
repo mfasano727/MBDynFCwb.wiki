@@ -269,4 +269,12 @@ select the part "slide".  Make sure the "slide" is in bold type to be sure it is
         *  Set the check box to enable editing Max Iterations, and set it to "6"
         *  Set the check box to enable editing Tolerance, and set it to ".001"
         *  Set the check box to enable editing Derivative Tolerance, and set it to ".05"
+        *  Click the OK button to create the new simulation.  
     <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/slide%20tutorial/sim_setup_gen.JPG" width="400" height="500"> <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/slide%20tutorial/sim_setup_prob.JPG" width="400" height="500">
+1.  Run the simulation.
+    1.  Double click the "slide_tut simulation in the FreeCAD model tree to select it.
+    1.  Run the simulation with command <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/icons/WrtMBDynIcon.svg" width="18" height="18">.
+        *  press the run simulation button in the dialog to start the simulation.
+    1.  Check the run by opening the file "_console.log" in the working directory with a text editor.
+        *  If the run was successful the last line in the file will say "MBDyn terminated normally"
+    <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/slide%20tutorial/run_sim.JPG" width="550" height="500"> 
