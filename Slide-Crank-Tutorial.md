@@ -238,5 +238,6 @@ select the part "slide".  Make sure the "slide" is in bold type to be sure it is
     *  select "slide_LCS_1" in the combobox labeled "node 1 LCS pos"
     *  select "LCS_gnd" in the combobox labeled "node 2 LCS pos"
     *  select "node 1 LCS axis" combobox labeled "how to define line direction". Anew combobox labeled "node 1 LCS axis" appears
-    *  select "Y" in the combobox labeled "node 1 LCS axis" 
+    *  select "Y" in the combobox labeled "node 1 LCS axis"
+    *  click the OK button to create the inline joint.  
     <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/slide%20tutorial/inline_slide_grd.JPG" width="600" height="500">
