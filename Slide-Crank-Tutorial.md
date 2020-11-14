@@ -257,3 +257,16 @@ select the part "slide".  Make sure the "slide" is in bold type to be sure it is
         *  The parts are already constrained to the xz plain. This way the model is not over constrained.
     1.  click the OK button to create the inline joint.  
     <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/slide%20tutorial/inline_conn_slide.JPG" width="600" height="500">
+# E. RUNNING THE SIMULATION AND POST PROCESSING
+1.  Set up the simulation using the command <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/icons/MBDyn_AddSim_cmd.svg" width="18" height="18">.
+    1.  In the "Edit Simulation dialog box select the "General" tab.
+        *    give the simulation the name "slide_tut"
+        *    select an appropriate directory for the working directory.
+    1.  In the "Edit Simulation dialog box select the "Problem" tab.
+        *  Set the Initial Time to "0.0"
+        *  Set the Final Time to "10.0"
+        *  Set the Time Step to "0.1"
+        *  Set the check box to enable editing Max Iterations, and set it to "6"
+        *  Set the check box to enable editing Tolerance, and set it to ".001"
+        *  Set the check box to enable editing Derivative Tolerance, and set it to ".05"
+    <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/slide%20tutorial/sim_setup_gen.JPG" width="400" height="500"> <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/slide%20tutorial/sim_setup_prob.JPG" width="400" height="500">
