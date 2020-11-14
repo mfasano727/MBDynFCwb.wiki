@@ -233,4 +233,10 @@ select the part "slide".  Make sure the "slide" is in bold type to be sure it is
     *  Select OK button to create revolute hinge joint.  
     <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/slide%20tutorial/rev_hinge.JPG" width="600" height="500">
 1. Create inline joint between the slide part and the ground(LCS_grnd) with the command <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/icons/inline_icon.svg" width="18" height="18">.
-    *  
+    *  select "slide001|cm" in the combobox labeled "node1"
+    *  select "Model|CS+gnd" in the combobox labeled "node2"
+    *  select "slide_LCS_1" in the combobox labeled "node 1 LCS pos"
+    *  select "LCS_gnd" in the combobox labeled "node 2 LCS pos"
+    *  select "node 1 LCS axis" combobox labeled "how to define line direction". Anew combobox labeled "node 1 LCS axis" appears
+    *  select "Y" in the combobox labeled "node 1 LCS axis" 
+    <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/slide%20tutorial/inline_slide_grd.JPG" width="600" height="500">
