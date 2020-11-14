@@ -282,4 +282,4 @@ select the part "slide".  Make sure the "slide" is in bold type to be sure it is
     1.  Press the "select output" button in the dialog box.
     1.  A get file dialog box will open. Selict the MBDyn output file "slide_tut.mov"
     1.  Press the OK button to start the animation of the model.
-    <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/slide%20tutorial/postproc.JPG" width="400" height="600">
+    <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/slide%20tutorial/postproc.JPG" width="600" height="400">
