@@ -234,10 +234,26 @@ select the part "slide".  Make sure the "slide" is in bold type to be sure it is
     <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/slide%20tutorial/rev_hinge.JPG" width="600" height="500">
 1. Create inline joint between the slide part and the ground(LCS_grnd) with the command <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/icons/inline_icon.svg" width="18" height="18">.
     1.  select "slide001|cm" in the combobox labeled "node1"
-    1.  select "Model|CS+gnd" in the combobox labeled "node2"
+    1.  select "Model|LCS_gnd" in the combobox labeled "node2"
     1.  select "slide_LCS_1" in the combobox labeled "node 1 LCS pos"
     1.  select "LCS_gnd" in the combobox labeled "node 2 LCS pos"
-    1.  select "node 1 LCS axis" combobox labeled "how to define line direction". Anew combobox labeled "node 1 LCS axis" appears
+    1.  select "node 1 LCS axis" combobox labeled "how to define line direction". A new combobox labeled "node 1 LCS axis" appears
     1.  select "Y" in the combobox labeled "node 1 LCS axis"
     1.  click the OK button to create the inline joint.  
     <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/slide%20tutorial/inline_slide_grd.JPG" width="600" height="500">
+1.  Create a prismatic joint between the slide part and the ground(LCS_grnd) with the command <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/icons/prismatic_icon.svg" width="18" height="18">.
+    1.  select "slide001|cm" in the combobox labeled "node1"
+    1.  select "Model|LCS_gnd" in the combobox labeled "node2"
+    1.  click the OK button to create the prismatic joint.  
+    <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/slide%20tutorial/prismatic.JPG" width="600" height="500">
+1. Create inline joint between the conn part and the slide with the command <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/icons/inline_icon.svg" width="18" height="18">.
+    1.  select "conn001|cm" in the combobox labeled "node1"
+    1.  select "slide001|cm" in the combobox labeled "node2"
+    1.  select "conn_LCS_2" in the combobox labeled "node 1 LCS pos"
+    1.  select "slide_LCS_1" in the combobox labeled "node 2 LCS pos"
+    1.  select "node 1 LCS axis" combobox labeled "how to define line direction". A new combobox labeled "node 1 LCS axis" appears
+    1.  select "Z" in the combobox labeled "node 1 LCS axis".
+        *  The inline joint with the  Z direction as the line of motion is used to reduce the constraints.
+        *  The parts are already constrained to the xz plain. This way the model is not over constrained.
+    1.  click the OK button to create the inline joint.  
+    <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/slide%20tutorial/inline_conn_slide.JPG" width="600" height="500">
