@@ -278,3 +278,8 @@ select the part "slide".  Make sure the "slide" is in bold type to be sure it is
     1.  Check the run by opening the file "_console.log" in the working directory with a text editor.
         *  If the run was successful the last line in the file will say "MBDyn terminated normally"
     <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/slide%20tutorial/run_sim.JPG" width="550" height="500"> 
+1.  Start Post Processing with the command <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/icons/postproc_icon.svg" width="18" height="18">.
+    1.  Press the "select output" button in the dialog box.
+    1.  A get file dialog box will open. Selict the MBDyn output file "slide_tut.mov"
+    1.  Press the OK button to start the animation of the model.
+    <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/slide%20tutorial/postproc.JPG" width="400" height="600">
