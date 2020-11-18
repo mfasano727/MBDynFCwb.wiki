@@ -1,3 +1,6 @@
+This tutorial shows how to create a FreeCAD model of a slide crank mechanism using the Assembly 4 workbench.  An MBDyn multibody dynamics model will be made with the FreeCAD MBDyn workbench.   An MBDyn simulation of the mechanism is run, and an animation from post processing of the MBDyn simulation output is run. 
+<img src="https://github.com/mfasano727/MBDynFCwb/blob/media/slide%20tutorial/slide_crank.JPG" width="600" height="300">
+
 # A. MODEL CREATION
 **I. Create the template assembly [Assembly4 workbench].**
 1. Create a new FreeCAD file.  
