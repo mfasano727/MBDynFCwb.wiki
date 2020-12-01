@@ -70,15 +70,15 @@ select the part "conn".  Make sure the "conn" is in bold type to be sure it is s
          It will prompt for a name, call it "LCS_conn_1".  
     1. Change the position/orientation of the LCS
         * Right click on LCS_conn_1 and select **edit datum** in the popup menu.   
-        * Select a reference with the **selection...** button:  Select the face of the hole closest to the origin in the view screen.  
-            In the text field to the right of the button it will say something like "Pocket001:Face7".  
-        * The LCS_conn_1 should be positioned at the middle of the hole.        
+        * Select a reference with the **selection...** button:  Select the edge offset from the XY plane of the hole closest to the origin. In the text field to the right of the button it will say something like "Pocket001:Edge18".  
+        * The LCS_conn_1 should be positioned at the middle of the hole edge.
+        * set the Attachment offset "Around the Z-axis" to -90 deg. so its orientation matches the global orientation.             
         * Click OK button at the top of the task panel to finish.\
     <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/slide%20tutorial/LCS_conn_1.JPG" width="800" height="500">
 
 1. Creation of LCS "LCS_conn_2"
-    1.  Follow the previous step (reference = face of hole of the hole far from the origin ("Pocket001:Face6")
-    1.  No need to change the rotation about any axis so its orientation matches the global orientation.  
+    1.  Follow the previous step (reference = edge offset from the XY plane of the hole far from the origin ("Pocket001:Edge16")
+    1.  set the Attachment offset "Around the Z-axis" to -90 deg. so its orientation matches the global orientation.  
     <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/slide%20tutorial/LCS_conn_2.JPG" width="400" height="500">
 
 **VIII. Create another Part using Assembly4 "**create part**" command.**
