@@ -35,8 +35,9 @@ select the part "crank".  Make sure the "crank" is in bold type to be sure it is
     1. Change the position/orientation of the LCS
         * Right click on LCS_crnk_1 and select **edit datum** in the popup menu.   
         * Select a reference with the **selection...** button:  Select the face of the hole closest to the origin in the view screen.  
-            In the text field to the right of the button it will say something like "Pocket:Face7".  
-        * The LCS_crnk_1 should be positioned at the middle of the hole.        
+            In the text field to the right of the button it will say something like "Pocket:Edge6".  
+        * set the Attachment offset "Around the Z-axis" to -90 deg.
+        * The LCS_crnk_1 should be positioned in the middle of the edge of the hole.        
         * Click OK button at the top of the task panel to finish.\
     <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/pend%20tutorial/edit_LCS_1.JPG" width="400" height="500">  <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/slide%20tutorial/LCS_crnk_1.JPG" width="800" height="500">
 
@@ -46,13 +47,13 @@ select the part "crank".  Make sure the "crank" is in bold type to be sure it is
     1.  No need to change the rotation about any axis so its orientation matches the global orientation.  
     <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/pend%20tutorial/edit_LCS_2.JPG" width="400" height="500">
 
-**IV. Create another Part using Assembly4 "**create part**" command.**
+**V. Create another Part using Assembly4 "**create part**" command.**
 1. <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/pend%20tutorial/asm4_icons/Asm4_Part.svg" width="18" height="18"> Call it "conn".\
         A new part will be in the Parts group at the top of the model tree.  
 select the part "conn".  Make sure the "conn" is in bold type to be sure it is selected.  
 1. <img src=https://github.com/mfasano727/MBDynFCwb/blob/media/pend%20tutorial/asm4_icons/Asm4_Body.svg width="18" height="18"> creates a body in the part "conn".
 
-**V. Create the conn geometry [Part design workbench].**  
+**VI. Create the conn geometry [Part design workbench].**  
 1. double click the body in part "conn" and the task panel will show.
 1. select create sketch.
 1. create a sketch in the xz plane.  
@@ -63,7 +64,7 @@ select the part "conn".  Make sure the "conn" is in bold type to be sure it is s
 1. In the sketch crate 2 circles 2mm radius along the y axis 4mm and 96mm from the origin.
 1. exit the sketcher and create a pocket from the sketch.  Choose symmetric to plane and through all for the pocket.
 
-**VI. Create the Local Coordinate Systems for the conn part [Assembly4 workbench].**
+**VII. Create the Local Coordinate Systems for the conn part [Assembly4 workbench].**
 1. Creation of LCS "LCS_conn_1"
     1. Select the crank part in the model tree.  
     1. Create local coordinate system(LCS) using the command <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/pend%20tutorial/asm4_icons/CoordinateSystem.svg" width="18" height="18">.\
@@ -81,13 +82,13 @@ select the part "conn".  Make sure the "conn" is in bold type to be sure it is s
     1.  No need to change the rotation about any axis so its orientation matches the global orientation.  
     <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/pend%20tutorial/edit_LCS_2.JPG" width="400" height="500">
 
-**VII. Create another Part using Assembly4 "**create part**" command.**
+**VIII. Create another Part using Assembly4 "**create part**" command.**
 1. <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/pend%20tutorial/asm4_icons/Asm4_Part.svg" width="18" height="18"> Call it "slide".\
         A new part will be in the Parts group at the top of the model tree.  
 select the part "slide".  Make sure the "slide" is in bold type to be sure it is selected.  
 1. <img src=https://github.com/mfasano727/MBDynFCwb/blob/media/pend%20tutorial/asm4_icons/Asm4_Body.svg width="18" height="18"> creates a body in the part "conn".
 
-**VIII. Create the slide geometry [Part design workbench].**  
+**IX. Create the slide geometry [Part design workbench].**  
 1. double click the body in part "slide" and the task panel will show.
 1. select create sketch.
 1. create a sketch in the xz plane.  
@@ -98,7 +99,7 @@ select the part "slide".  Make sure the "slide" is in bold type to be sure it is
 1. In the sketch crate  circle 2mm radius along the y axis 4mm from the origin.
 1. exit the sketcher and create a pocket from the sketch.  Choose symmetric to plane and through all for the pocket.
 
-**IX. Create the Local Coordinate Systems for the slide part [Assembly4 workbench].**
+**X. Create the Local Coordinate Systems for the slide part [Assembly4 workbench].**
 1. Creation of LCS "LCS_slide_1"
     1. Select the crank part in the model tree.  
     1. Create local coordinate system(LCS) using the command <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/pend%20tutorial/asm4_icons/CoordinateSystem.svg" width="18" height="18">.\
