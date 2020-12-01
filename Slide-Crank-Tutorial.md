@@ -34,8 +34,7 @@ select the part "crank".  Make sure the "crank" is in bold type to be sure it is
          It will prompt for a name, call it "LCS_crnk_1".  
     1. Change the position/orientation of the LCS
         * Right click on LCS_crnk_1 and select **edit datum** in the popup menu.   
-        * Select a reference with the **selection...** button:  Select the face of the hole closest to the origin in the view screen.  
-            In the text field to the right of the button it will say something like "Pocket:Edge6".  
+        * Select a reference with the **selection...** button:  Select the edge on the XY plane of the hole closest to the origin. In the text field to the right of the button it will say something like "Pocket:Edge6".  
         * The LCS_crnk_1 should be positioned in the middle of the edge of the hole. Note the edge highlighted green in picture below.
         * set the Attachment offset "Around the Z-axis" to -90 deg. so its orientation matches the global orientation.     
         * Click OK button at the top of the task panel to finish.\
@@ -43,7 +42,7 @@ select the part "crank".  Make sure the "crank" is in bold type to be sure it is
 
 
 1. Creation of LCS "LCS_crnk_2"
-    1.  Follow the previous step (reference = face of hole of the hole far from the origin ("Pocket:Edge5")
+    1.  Follow the previous step (reference = edge on the XY plane of the hole far from the origin ("Pocket:Edge5")
     1.  set the Attachment offset "Around the Z-axis" to -90 deg. so its orientation matches the global orientation.  
     <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/pend%20tutorial/edit_LCS_2.JPG" width="400" height="500">
 
