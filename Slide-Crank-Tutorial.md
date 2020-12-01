@@ -44,7 +44,7 @@ select the part "crank".  Make sure the "crank" is in bold type to be sure it is
 1. Creation of LCS "LCS_crnk_2"
     1.  Follow the previous step (reference = edge on the XY plane of the hole far from the origin ("Pocket:Edge5")
     1.  set the Attachment offset "Around the Z-axis" to -90 deg. so its orientation matches the global orientation.  
-    <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/pend%20tutorial/edit_LCS_2.JPG" width="400" height="500">
+    <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/slide%20tutorial/LCS_crnk_2.JPG" width="400" height="500">
 
 **V. Create another Part using Assembly4 "**create part**" command.**
 1. <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/pend%20tutorial/asm4_icons/Asm4_Part.svg" width="18" height="18"> Call it "conn".\
@@ -74,12 +74,12 @@ select the part "conn".  Make sure the "conn" is in bold type to be sure it is s
             In the text field to the right of the button it will say something like "Pocket001:Face7".  
         * The LCS_conn_1 should be positioned at the middle of the hole.        
         * Click OK button at the top of the task panel to finish.\
-    <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/pend%20tutorial/edit_LCS_1.JPG" width="400" height="500">
+    <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/slide%20tutorial/LCS_conn_1.JPG" width="800" height="500">
 
 1. Creation of LCS "LCS_conn_2"
     1.  Follow the previous step (reference = face of hole of the hole far from the origin ("Pocket001:Face6")
     1.  No need to change the rotation about any axis so its orientation matches the global orientation.  
-    <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/pend%20tutorial/edit_LCS_2.JPG" width="400" height="500">
+    <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/slide%20tutorial/LCS_conn_2.JPG" width="400" height="500">
 
 **VIII. Create another Part using Assembly4 "**create part**" command.**
 1. <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/pend%20tutorial/asm4_icons/Asm4_Part.svg" width="18" height="18"> Call it "slide".\
