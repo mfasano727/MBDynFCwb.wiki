@@ -105,11 +105,11 @@ select the part "slide".  Make sure the "slide" is in bold type to be sure it is
          It will prompt for a name, call it "LCS_conn_1".  
     1. Change the position/orientation of the LCS
         * Right click on LCS_slide_1 and select **edit datum** in the popup menu.   
-        * Select a reference with the **selection...** button:  Select the face of the hole closest to the origin in the view screen.  
-            In the text field to the right of the button it will say something like "Pocket002:Face6".  
-        * The LCS_slide_1 should be positioned at the middle of the hole.        
+        * Select a reference with the **selection...** button:  Select the edge on the XY plane of the hole closest to the origin. In the text field to the right of the button it will say something like "Pocket002:Edge5".  
+        * The LCS_slide_1 should be positioned at the middle of the hole edge.
+        * set the Attachment offset "Around the Z-axis" to -90 deg. so its orientation matches the global orientation.             
         * Click OK button at the top of the task panel to finish.\
-    <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/pend%20tutorial/edit_LCS_1.JPG" width="400" height="500">
+    <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/slide%20tutorial/LCS_slide_1.JPG" width="800" height="500">
 
 **IMPORTANT:** At this point you need to Save the file, I called it "slide_crank", close it and reopen the file. Don't skip this step. App::Link feature needs this.  
 
