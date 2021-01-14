@@ -24,7 +24,7 @@ select the part "crank".  Make sure the "crank" is in bold type to be sure it is
 1. Pad the rectangular sketch in the positive y direction 30mm.  
 1. If the new Body is not included in the crank part, drag and drop it to the crank part.
 1. With the body selected, create a sketch in the xy plane.
-1. In the sketch crate 2 circles 2mm radius along the y axis 4mm and 26mm from the origin.
+1. In the sketch create 2 circles 2mm radius along the y axis 4mm and 26mm from the origin.
 1. exit the sketcher and create a pocket from the sketch.  Choose symmetric to plane and through all for the pocket.
 
 **IV. Create the Local Coordinate Systems for the crank part [Assembly4 workbench].**
@@ -57,15 +57,16 @@ select the part "conn".  Make sure the "conn" is in bold type to be sure it is s
 1. select create sketch.
 1. create a sketch in the xz plane.  
 1. Draw a rectangle 5mm by 10mm and constrain it so a long side is centered on the x-axis and on the x-axis.  
+    <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/slide%20tutorial/sketch_rec_conn.JPG" width="500" height="300">
 1. **Pad** the rectangular sketch in the positive y direction 100mm.  
 1. If the new Body is not included in the conn part, drag and drop it to the conn part.
 1. With the body selected, create a sketch in the XY plane.
-1. In the sketch crate 2 circles 2mm radius along the y axis 4mm and 96mm from the origin.
+1. In the sketch create 2 circles 2mm radius along the y axis 4mm and 96mm from the origin.
 1. exit the sketcher and create a pocket from the sketch.  Choose symmetric to plane and through all for the pocket.
 
 **VII. Create the Local Coordinate Systems for the conn part [Assembly4 workbench].**
 1. Creation of LCS "LCS_conn_1"
-    1. Select the crank part in the model tree.  
+    1. Select the conn part in the model tree.  
     1. Create local coordinate system(LCS) using the command <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/pend%20tutorial/asm4_icons/CoordinateSystem.svg" width="18" height="18">.\
          It will prompt for a name, call it "LCS_conn_1".  
     1. Change the position/orientation of the LCS
@@ -85,7 +86,7 @@ select the part "conn".  Make sure the "conn" is in bold type to be sure it is s
 1. <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/pend%20tutorial/asm4_icons/Asm4_Part.svg" width="18" height="18"> Call it "slide".\
         A new part will be in the Parts group at the top of the model tree.  
 select the part "slide".  Make sure the "slide" is in bold type to be sure it is selected.  
-1. <img src=https://github.com/mfasano727/MBDynFCwb/blob/media/pend%20tutorial/asm4_icons/Asm4_Body.svg width="18" height="18"> creates a body in the part "conn".
+1. <img src=https://github.com/mfasano727/MBDynFCwb/blob/media/pend%20tutorial/asm4_icons/Asm4_Body.svg width="18" height="18"> creates a body in the part "slide".
 
 **IX. Create the slide geometry [Part design workbench].**  
 1. double click the body in part "slide" and the task panel will show.
@@ -100,12 +101,12 @@ select the part "slide".  Make sure the "slide" is in bold type to be sure it is
 
 **X. Create the Local Coordinate Systems for the slide part [Assembly4 workbench].**
 1. Creation of LCS "LCS_slide_1"
-    1. Select the crank part in the model tree.  
+    1. Select the slide part in the model tree.  
     1. Create local coordinate system(LCS) using the command <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/pend%20tutorial/asm4_icons/CoordinateSystem.svg" width="18" height="18">.\
-         It will prompt for a name, call it "LCS_conn_1".  
+         It will prompt for a name, call it "LCS_slide_1".  
     1. Change the position/orientation of the LCS
         * Right click on LCS_slide_1 and select **edit datum** in the popup menu.   
-        * Select a reference with the **selection...** button:  Select the edge on the XY plane of the hole closest to the origin. In the text field to the right of the button it will say something like "Pocket002:Edge5".  
+        * Select a reference with the **selection...** button:  Select the edge on the XY plane of the hole. In the text field to the right of the button it will say something like "Pocket002:Edge5".  
         * The LCS_slide_1 should be positioned at the middle of the hole edge.
         * set the Attachment offset "Around the Z-axis" to -90 deg. so its orientation matches the global orientation.             
         * Click OK button at the top of the task panel to finish.\
