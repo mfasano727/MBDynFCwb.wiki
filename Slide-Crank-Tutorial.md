@@ -10,7 +10,7 @@ This tutorial shows how to create a FreeCAD model of a slide crank mechanism usi
 # B. PART CREATION
 **II. Create a Part using Assembly4 "**create part**" command.**
 1. <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/pend%20tutorial/asm4_icons/Asm4_Part.svg" width="18" height="18"> Call it "crank".\
-        A new part will be in the Parts group at the top of the model tree.  
+        command creates a new part in the Parts group at the top of the model tree.  
 select the part "crank".  Make sure the "crank" is in bold type to be sure it is selected.  
 1. <img src=https://github.com/mfasano727/MBDynFCwb/blob/media/pend%20tutorial/asm4_icons/Asm4_Body.svg width="18" height="18"> creates a body in the part "crank".
 
@@ -34,7 +34,7 @@ select the part "crank".  Make sure the "crank" is in bold type to be sure it is
          It will prompt for a name, call it "LCS_crnk_1".  
     1. Change the position/orientation of the LCS
         * Right click on LCS_crnk_1 and select **edit datum** in the popup menu.   
-        * Select a reference with the **selection...** button:  Select the edge on the XY plane of the hole closest to the origin. In the text field to the right of the button it will say something like "Pocket:Edge6".  
+        * Select a reference with the **selection...** button:  Select the edge on the XY plane of the hole closest to the origin. In the text field to the right of the button it will say something like "Pocket:Edge5".  
         * The LCS_crnk_1 should be positioned in the middle of the edge of the hole. Note the edge highlighted green in picture below.
         * set the Attachment offset "Around the Z-axis" to -90 deg. so its orientation matches the global orientation.     
         * Click OK button at the top of the task panel to finish.\
