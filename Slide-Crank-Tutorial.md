@@ -15,7 +15,7 @@ select the part "crank".  Make sure the "crank" is in bold type to be sure it is
 1. <img src=https://github.com/mfasano727/MBDynFCwb/blob/media/pend%20tutorial/asm4_icons/Asm4_Body.svg width="18" height="18"> creates a body in the part "crank".
 
 **III. Create the crank geometry [Part design workbench].**  
-1. double click the body in part "crank" and the task panel will show.
+1. double click the body in part "crank" and the task panel will show. Part Design workbench will be activated
 1. select create sketch.
 1. create a sketch in the xz plane.  
 1. Draw a rectangle 5mm by 10mm and constrain it so a long side is centered on the x-axis and on the x-axis.  
@@ -29,6 +29,7 @@ select the part "crank".  Make sure the "crank" is in bold type to be sure it is
 
 **IV. Create the Local Coordinate Systems for the crank part [Assembly4 workbench].**
 1. Creation of LCS "LCS_crnk_1"
+    1. activate the Assemly 4 workench  
     1. Select the crank part in the model tree.  
     1. Create local coordinate system(LCS) using the command <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/pend%20tutorial/asm4_icons/CoordinateSystem.svg" width="18" height="18">.\
          It will prompt for a name, call it "LCS_crnk_1".  
