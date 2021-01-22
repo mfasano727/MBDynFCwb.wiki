@@ -48,6 +48,7 @@ select the part "crank".  Make sure the "crank" is in bold type to be sure it is
     <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/slide%20tutorial/LCS_crnk_2.JPG" width="400" height="500">
 
 **V. Create another Part using Assembly4 "**create part**" command.**
+1. set the crank part visibility to false to hide the part.
 1. <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/pend%20tutorial/asm4_icons/Asm4_Part.svg" width="18" height="18"> Call it "conn".\
         A new part will be in the Parts group at the top of the model tree.  
 select the part "conn".  Make sure the "conn" is in bold type to be sure it is selected.  
