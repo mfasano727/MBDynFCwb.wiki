@@ -29,7 +29,7 @@ select the part "crank".  Make sure the "crank" is in bold type to be sure it is
 
 **IV. Create the Local Coordinate Systems for the crank part [Assembly4 workbench].**
 1. Creation of LCS "LCS_crnk_1"
-    1. activate the Assembly 4 workench  
+    1. activate the Assembly 4 workbench  
     1. Select the crank part in the model tree.  
     1. Create local coordinate system(LCS) using the command <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/pend%20tutorial/asm4_icons/CoordinateSystem.svg" width="18" height="18">.\
          It will prompt for a name, call it "LCS_crnk_1".  
@@ -68,7 +68,7 @@ select the part "conn".  Make sure the "conn" is in bold type to be sure it is s
 
 **VII. Create the Local Coordinate Systems for the conn part [Assembly4 workbench].**
 1. Creation of LCS "LCS_conn_1"
-    1. activate the Assembly 4 workench
+    1. activate the Assembly 4 workbench
     1. Select the conn part in the model tree.  
     1. Create local coordinate system(LCS) using the command <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/pend%20tutorial/asm4_icons/CoordinateSystem.svg" width="18" height="18">.\
          It will prompt for a name, call it "LCS_conn_1".  
@@ -106,7 +106,7 @@ select the part "slide".  Make sure the "slide" is in bold type to be sure it is
 
 **X. Create the Local Coordinate Systems for the slide part [Assembly4 workbench].**
 1. Creation of LCS "LCS_slide_1"
-    1. 
+    1. activate the Assembly 4 workbench 
     1. Select the slide part in the model tree.  
     1. Create local coordinate system(LCS) using the command <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/pend%20tutorial/asm4_icons/CoordinateSystem.svg" width="18" height="18">.\
          It will prompt for a name, call it "LCS_slide_1".  
