@@ -86,6 +86,7 @@ select the part "conn".  Make sure the "conn" is in bold type to be sure it is s
     <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/slide%20tutorial/LCS_conn_2.JPG" width="400" height="500">
 
 **VIII. Create another Part using Assembly4 "**create part**" command.(Assembly 4 workbench)**
+1. Set the visability of the conn part to hide it.
 1. <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/pend%20tutorial/asm4_icons/Asm4_Part.svg" width="18" height="18"> Call it "slide".\
         A new part will be in the Parts group at the top of the model tree.  
 select the part "slide".  Make sure the "slide" is in bold type to be sure it is selected.  
@@ -93,18 +94,19 @@ select the part "slide".  Make sure the "slide" is in bold type to be sure it is
 
 **IX. Create the slide geometry [Part design workbench].**  
 1. double click the body in part "slide" and the task panel will show.
-1. select create sketch.
+1. Select create sketch.
 1. create a sketch in the xz plane.  
 1. Draw a rectangle 5mm by 15mm and constrain it so a long side is centered on the x axis and on the z axis.
     <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/slide%20tutorial/sketch_rec_slide.JPG" width="500" height="300">  
 1. **Pad** the rectangular sketch in the positive y direction 25mm.  
 1. If the new Body is not included in the slide part, drag and drop it to the conn part.
 1. With the body selected, create a sketch in the XY plane.
-1. In the sketch crate  circle 2mm radius along the y axis 4mm from the origin.
+1. In the sketch create a circle with 2mm radius along the y axis 4mm from the origin.
 1. exit the sketcher and create a pocket from the sketch.  Choose symmetric to plane and through all for the pocket.
 
 **X. Create the Local Coordinate Systems for the slide part [Assembly4 workbench].**
 1. Creation of LCS "LCS_slide_1"
+    1. 
     1. Select the slide part in the model tree.  
     1. Create local coordinate system(LCS) using the command <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/pend%20tutorial/asm4_icons/CoordinateSystem.svg" width="18" height="18">.\
          It will prompt for a name, call it "LCS_slide_1".  
