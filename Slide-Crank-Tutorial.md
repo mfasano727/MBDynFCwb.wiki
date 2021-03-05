@@ -18,7 +18,8 @@ select the part "crank".  Make sure the "crank" is in bold type to be sure it is
 1. double click the body in part "crank" and the task panel will show. Part Design workbench will be activated
 1. select create sketch.
 1. create a sketch in the xz plane.  
-1. Draw a rectangle 5mm by 10mm and constrain it so a long side is centered on the x-axis and on the x-axis.  
+1. Draw a rectangle 5mm by 10mm and constrain it so a long side is centered on the x-axis and on the x-axis.
+1. Make the rectangle so it is on the z negative side of the x axis.
     <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/slide%20tutorial/sketch_rec_crnk.JPG" width="500" height="300">
 
 1. Pad the rectangular sketch in the positive y direction 30mm.  
@@ -43,7 +44,7 @@ select the part "crank".  Make sure the "crank" is in bold type to be sure it is
 
 
 1. Creation of LCS "LCS_crnk_2"
-    1.  Follow the previous step (reference = edge on the XY plane of the hole far from the origin ("Pocket:Edge5")
+    1.  Follow the previous step (reference = edge on the XY plane of the hole far from the origin ("Pocket:Edge6")
     1.  set the Attachment offset "Around the Z-axis" to -90 deg. so its orientation matches the global orientation.  
     <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/slide%20tutorial/LCS_crnk_2.JPG" width="400" height="500">
 
@@ -59,6 +60,7 @@ select the part "conn".  Make sure the "conn" is in bold type to be sure it is s
 1. select create sketch.
 1. create a sketch in the xz plane.  
 1. Draw a rectangle 5mm by 10mm and constrain it so a long side is centered on the x-axis and on the x-axis.  
+1. Make the rectangle so it is on the z positive side of the x-axis.
     <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/slide%20tutorial/sketch_rec_conn.JPG" width="500" height="300">
 1. **Pad** the rectangular sketch in the positive y direction 100mm.  
 1. If the new Body is not included in the conn part, drag and drop it to the conn part.
@@ -96,7 +98,8 @@ select the part "slide".  Make sure the "slide" is in bold type to be sure it is
 1. double click the body in part "slide" and the task panel will show.
 1. Select create sketch.
 1. create a sketch in the xz plane.  
-1. Draw a rectangle 5mm by 15mm and constrain it so a long side is centered on the x axis and on the z axis.
+1. Draw a rectangle 5mm by 15mm and constrain it so a long side is centered on the x axis and on the x axis.
+1. Make the rectangle so it is on the z negative side of the x-axis.
     <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/slide%20tutorial/sketch_rec_slide.JPG" width="500" height="300">  
 1. **Pad** the rectangular sketch in the positive y direction 25mm.  
 1. If the new Body is not included in the slide part, drag and drop it to the conn part.
