@@ -129,7 +129,7 @@ select the part "slide".  Make sure the "slide" is in bold type to be sure it is
     1. edit the LCS:
         * reference=LCS_Origin (can be selected from the model tree)
         *  No need to change the rotation about any axis so its orientation matches the global orientation.
-    <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/pend%20tutorial/edit_LCS_gnd.JPG" width="400" height="500">
+    <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/slide%20tutorial/LSC_gnd.JPG" width="400" height="500">
 
 **II. Add crank part.**
 1. Insert the crank part in the assembly using the command <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/pend%20tutorial/asm4_icons/Link_Part.svg" width="18" height="18">. 
@@ -228,8 +228,15 @@ select the part "slide".  Make sure the "slide" is in bold type to be sure it is
     1.  Select OK button to create node.
     1.  This will be at the pivot of the crank.
     <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/slide%20tutorial/struct_node_dia.JPG" width="400" height="500">  
-     
-**V  Create axial Rotation joint**
+
+**V create clamp joint**  
+1.  Create clamp joint using the command <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/icons/clamp_icon.svg" width="18" height="18">.   
+    1.  Select Model|LCS_gnd from the "node 1" comobox  
+    1.  select "LCS_gnd" in the combobox labeled "node 1 LCS"
+    1.  Select OK button to create joint.
+    <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/slide%20tutorial/clamp.JPG" width="600" height="500">  
+
+**VI  Create axial Rotation joint**
 1.  Create axial rotation joint using the command <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/icons/axialrotIcon.svg" width="18" height="18">. 
     1.  Select crank001|cm from the "node 1" comobox
     1.  Select Model|LCS_gnd from the "node 2" comobox
@@ -240,7 +247,7 @@ select the part "slide".  Make sure the "slide" is in bold type to be sure it is
     1.  Select OK button to create axial rotation joint.  
     <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/slide%20tutorial/rev_rotation.JPG" width="600" height="500">  
 
-**VI Create revolute hinge between the crank and conn parts**    
+**VII Create revolute hinge between the crank and conn parts**    
 1.  Create revolute hinge joint between the crank and conn parts using the command <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/icons/RevoluteHingeIcon.svg" width="18" height="18">. 
     1.  Select crank001|cm from the "node 1" comobox
     1.  Select conn|cm from the "node 2" comobox
@@ -249,7 +256,7 @@ select the part "slide".  Make sure the "slide" is in bold type to be sure it is
     1.  Select "conn001|LCS_conn_1 z" from "Choose Z axis from LCS" combobox to assign axis of rotation.
     1.  Select OK button to create revolute hinge joint.  
     <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/slide%20tutorial/rev_hinge.JPG" width="600" height="500">  
-**VII  Create inline joint**  
+**VIII  Create inline joint**  
 1. Create inline joint between the slide part and the ground(LCS_grnd) with the command <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/icons/inline_icon.svg" width="18" height="18">.
     1.  select "slide001|cm" in the combobox labeled "node1"
     1.  select "Model|LCS_gnd" in the combobox labeled "node2"
@@ -259,13 +266,13 @@ select the part "slide".  Make sure the "slide" is in bold type to be sure it is
     1.  select "Y" in the combobox labeled "node 1 LCS axis"
     1.  click the OK button to create the inline joint.  
     <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/slide%20tutorial/inline_slide_grd.JPG" width="600" height="500">  
-**VIII  Create a prismatic joint**  
+**Ix  Create a prismatic joint**  
 1.  Create a prismatic joint between the slide part and the ground(LCS_grnd) with the command <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/icons/prismatic_icon.svg" width="18" height="18">.
     1.  select "slide001|cm" in the combobox labeled "node1"
     1.  select "Model|LCS_gnd" in the combobox labeled "node2"
     1.  click the OK button to create the prismatic joint.  
     <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/slide%20tutorial/prismatic.JPG" width="600" height="500">  
-**IX Create inline joint**  
+**X Create inline joint**  
 1. Create inline joint between the conn part and the slide with the command <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/icons/inline_icon.svg" width="18" height="18">.
     1.  select "conn001|cm" in the combobox labeled "node1"
     1.  select "slide001|cm" in the combobox labeled "node2"
