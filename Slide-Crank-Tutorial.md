@@ -102,7 +102,7 @@ select the part "slide".  Make sure the "slide" is in bold type to be sure it is
 1. Make the rectangle so it is on the z negative side of the x-axis.
     <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/slide%20tutorial/sketch_rec_slide.JPG" width="500" height="300">  
 1. **Pad** the rectangular sketch in the positive y direction 25mm.  
-1. If the new Body is not included in the slide part, drag and drop it to the conn part.
+1. If the new Body is not included in the slide part, drag and drop it to the slide part.
 1. With the body selected, create a sketch in the XY plane.
 1. In the sketch create a circle with 2mm radius along the y axis 4mm from the origin.
 1. exit the sketcher and create a pocket from the sketch.  Choose symmetric to plane and through all for the pocket.
@@ -146,7 +146,7 @@ select the part "slide".  Make sure the "slide" is in bold type to be sure it is
 1. Place the part **crank001** by editing the Attachment Offset property.   
     1.  In the property view panel double click the "**...**" to the right of the Attachment Offset property.  
     1.  The task panel will show a placement editor.  
-    1.  In the field labeled "z-axis:", type "-2.5mm" to have it offset -2.5mm along z-axis.   
+    1.  See that the translation fields and rotation fields are a 0.0   
     1.  Click OK button at the top of the task panel to finish.  
     <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/pend%20tutorial/prop_view.png" width="400" height="500"> <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/slide%20tutorial/crank_attach.JPG" width="400" height="500">   
 
@@ -165,7 +165,7 @@ select the part "slide".  Make sure the "slide" is in bold type to be sure it is
 1. Place the part **conn001** by editing the Attachment Offset property.   
     1.  In the property view panel double click the "**...**" to the right of the Attachment Offset property.  
     1.  The task panel will show a placement editor.  
-    1.  In the field labeled "z-axis:", type "5mm" to have it offset 5mm along z-axis.   
+    1.  See that the translation fields are a 0.0   
     1.  Set the field labeled "Around z-axis:" to 10.0 deg
     1.  Click OK button at the top of the task panel to finish.  
     <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/pend%20tutorial/prop_view.png" width="400" height="500"> <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/slide%20tutorial/conn_attach.JPG" width="400" height="500">   
@@ -185,7 +185,7 @@ select the part "slide".  Make sure the "slide" is in bold type to be sure it is
 1. Place the part **slide001** by editing the Attachment Offset property.   
     1.  In the property view panel double click the "**...**" to the right of the Attachment Offset property.  
     1.  The task panel will show a placement editor.  
-    1.  In the field labeled "z-axis:", type "-5mm" to have it offset -5mm along z-axis.   
+    1.  See that the translation fields are a 0.0   
     1.  Set the field labeled "Around z-axis:" to -10.0 deg
     1.  Click OK button at the top of the task panel to finish.  
     <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/pend%20tutorial/prop_view.png" width="400" height="500"> <img src="https://github.com/mfasano727/MBDynFCwb/blob/media/slide%20tutorial/slide_attach.JPG" width="400" height="500">   
